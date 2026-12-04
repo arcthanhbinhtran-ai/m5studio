@@ -246,11 +246,11 @@ window.M5_PLUGINS = [
   },
   {
     id: "hot-tree",
-    ten: "HOT TREE",
+    ten: "Library asset",
     moTaNgan: "Rải cây, người, xe trong SketchUp: thư viện có sẵn 10 cây, 44 người, 4 xe, bấm để đặt, xoay và co giãn ngẫu nhiên, thả xuống địa hình.",
     moTa: "Bấm lên mô hình để đặt cây, người, xe — chân mẫu nằm đúng điểm bấm. Có sẵn thư viện 10 cây, 44 người (2D, luôn quay mặt về camera) và 4 xe; thêm thư mục .skp của bạn nếu muốn, có ảnh xem trước, tích nhiều mẫu thì mỗi lần bấm lấy ngẫu nhiên. Xoay và co giãn ngẫu nhiên để hàng cây trông tự nhiên, thả mọi thứ xuống mặt đất dốc chỉ một nút. Giao diện tiếng Anh, gọn; hướng dẫn PDF và video tiếng Việt. Bản thử, đang hoàn thiện.",
     phanMem: "SketchUp",
-    trangThai: "pro",
+    trangThai: "sap-ra-mat",
     gia: "25.000 đ",
     phienBan: "1.0",
     luotTai: null,

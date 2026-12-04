@@ -327,7 +327,7 @@
         (taiDuoc ? '<p class="note" id="ghiChuTai">' + (p.cachCai ? T(p.cachCai.vi, p.cachCai.en) :
                                                        T("Tải về, giải nén, đóng AutoCAD rồi chạy <b>CaiDat.bat</b>.",
                                                        "Download, unzip, close AutoCAD and run <b>CaiDat.bat</b>.")) + "</p>" : "") +
-        (p.muaMa ? '<p class="note mua-ma">' + T(p.muaMa.vi, p.muaMa.en) + "</p>" : "") +
+        (p.muaMa && p.trangThai !== "sap-ra-mat" ? '<p class="note mua-ma">' + T(p.muaMa.vi, p.muaMa.en) + "</p>" : "") +
         (L(p, "tinhNang") && L(p, "tinhNang").length ? '<ul class="feat">' + L(p, "tinhNang").map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" : "") +
       "</div><div>" +
         '<section class="panel">' + video + "</section>" +
