@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mã hoá file nội bộ — M5 STUDIO</title>
+<style>
+  body { margin: 0; background: #18181A; color: #EEEEF0; font-family: "Segoe UI", Arial, sans-serif; line-height: 1.55; }
+  main { max-width: 640px; margin: 48px auto; padding: 0 20px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  p, li { color: #C6C6CA; }
+  label { display: block; font-weight: 700; margin: 18px 0 6px; }
+  input { width: 100%; box-sizing: border-box; min-height: 44px; padding: 8px 12px; border-radius: 10px; border: 1px solid #44444A; background: #101012; color: #EEEEF0; font: inherit; }
+  button { margin-top: 20px; min-height: 46px; padding: 0 22px; border: 0; border-radius: 10px; background: #D63A34; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+  #tb { margin-top: 14px; font-weight: 700; }
+  code { background: #262629; padding: 1px 6px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mã hoá file nội bộ</h1>
+  <p>Dùng khi có bản plugin mới hoặc muốn đổi mật khẩu. Mọi thứ chạy ngay trong trình duyệt của bạn — file và mật khẩu không gửi đi đâu.</p>
+  <ol>
+    <li>Chọn file <b>.zip</b> bản mới, nhập mật khẩu admin (2 lần), bấm <b>Mã hoá</b>.</li>
+    <li>Trình duyệt tải về file <code>.m5k</code>. Chép đè vào <code>assets/files/</code> của web (ví dụ <code>max-import-pro.m5k</code>).</li>
+    <li>Trong <code>data/plugins.js</code>, sửa <code>phienBan</code> và <code>tenFile</code> của plugin cho khớp bản mới.</li>
+  </ol>
+  <form id="f">
+    <label for="file">File .zip</label>
+    <input id="file" type="file" accept=".zip" required>
+    <label for="ten">Tên file .m5k tải về</label>
+    <input id="ten" value="max-import-pro.m5k" required>
+    <label for="mk1">Mật khẩu admin</label>
+    <input id="mk1" type="password" autocomplete="new-password" required minlength="8">
+    <label for="mk2">Nhập lại mật khẩu</label>
+    <input id="mk2" type="password" autocomplete="new-password" required minlength="8">
+    <button type="submit">Mã hoá</button>
+    <div id="tb" aria-live="polite"></div>
+  </form>
+</main>
+<script>
+// Định dạng M5K1 (trang chi tiết plugin đọc được):
+// "M5K1" | số vòng PBKDF2 (4 byte) | salt 16 | iv 12 | dữ liệu AES-256-GCM
+var VONG = 310000;
+document.getElementById("f").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var tb = document.getElementById("tb");
+  var mk = document.getElementById("mk1").value;
+  if (mk !== document.getElementById("mk2").value) { tb.textContent = "Hai lần nhập mật khẩu không giống nhau."; return; }
+  if (!window.crypto || !crypto.subtle) { tb.textContent = "Trình duyệt không hỗ trợ. Mở trang này qua https hoặc localhost."; return; }
+  var f = document.getElementById("file").files[0];
+  tb.textContent = "Đang mã hoá…";
+  var salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+  Promise.all([f.arrayBuffer(), crypto.subtle.importKey("raw", new TextEncoder().encode(mk), "PBKDF2", false, ["deriveKey"])])
+    .then(function (r) {
+      return crypto.subtle.deriveKey({ name: "PBKDF2", salt: salt, iterations: VONG, hash: "SHA-256" },
+        r[1], { name: "AES-GCM", length: 256 }, false, ["encrypt"])
+        .then(function (key) { return crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, key, r[0]); });
+    })
+    .then(function (ct) {
+      var head = new Uint8Array(8);
+      head.set([77, 53, 75, 49]);
+      new DataView(head.buffer).setUint32(4, VONG);
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([head, salt, iv, new Uint8Array(ct)]));
+      a.download = document.getElementById("ten").value || "file.m5k";
+      document.body.appendChild(a); a.click(); a.remove();
+      tb.textContent = "Xong: đã tải " + a.download + ". Chép vào assets/files/ rồi đẩy web lên.";
+    })
+    .catch(function (err) { tb.textContent = "Lỗi: " + err; });
+});
+</script>
+</body>
+</html>

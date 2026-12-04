@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#202023"/>
+  <!-- khối nhà isometric (model) + kính lúp + dấu soát, nét đỏ M5 -->
+  <g fill="none" stroke="#D63A34" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="100,150 170,115 240,150 170,185" fill="#D63A34" fill-opacity="0.12"/>
+    <polygon points="100,150 170,185 170,225 100,190" fill="#D63A34" fill-opacity="0.35"/>
+    <polygon points="240,150 170,185 170,225 240,190" fill="#D63A34" fill-opacity="0.62"/>
+    <polyline points="100,150 170,80 240,150"/>
+    <line x1="170" y1="80" x2="170" y2="115" stroke-dasharray="6 5"/>
+    <line x1="100" y1="170" x2="170" y2="205" stroke-opacity="0.6"/>
+    <line x1="240" y1="170" x2="170" y2="205" stroke-opacity="0.6"/>
+  </g>
+  <g stroke="#EEEEF0" stroke-width="8" fill="none" stroke-linecap="round">
+    <circle cx="262" cy="118" r="40" fill="#202023" fill-opacity="0.7"/>
+    <line x1="291" y1="147" x2="322" y2="178"/>
+  </g>
+  <polyline points="244,118 257,131 281,104" fill="none" stroke="#4CC38A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="272" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#EEEEF0" letter-spacing="4">HOT SOÁT BẢN VẼ</text>
+</svg>
