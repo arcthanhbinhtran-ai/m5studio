@@ -77,7 +77,7 @@
 
   /* ---------- Đầu trang / chân trang ---------- */
   function dauTrang(trang) {
-    var muc = [["index.html", T("Trang chủ", "Home"), "chu"], ["plugin.html", "Plugin", "plugin"], ["thu-vien.html", T("Thư viện", "Library"), "thuvien"], ["bai-viet.html", T("Bài viết", "Articles"), "baiviet"], ["nghien-cuu.html", T("Nghiên cứu", "Research"), "nghiencuu"]];
+    var muc = [["index.html", T("Trang chủ", "Home"), "chu"], ["plugin.html", "Plugin", "plugin"], ["thu-vien.html", T("Thư viện", "Library"), "thuvien"], ["bai-viet.html", T("Bài viết", "Articles"), "baiviet"], ["laboratory.html", "Laboratory", "nghiencuu"]];
     var nav = muc.map(function (m) {
       return '<a href="' + m[0] + '"' + (m[2] === trang ? ' class="on"' : "") + ">" + m[1] + "</a>";
     }).join("");
@@ -569,7 +569,7 @@
           return '<figure class="shot"><img src="' + a.anh + '" alt="' + esc(chu) + '"><figcaption>' + esc(chu) + "</figcaption></figure>";
         }).join("");
         return '<section class="nc-plugin" id="' + esc(p.id) + '"><div class="detail"><div>' +
-          '<div class="kicker">' + T("NGHIÊN CỨU", "RESEARCH") + (p.phanMem ? " · " + esc(p.phanMem).toUpperCase() : "") + "</div>" +
+          '<div class="kicker">' + "LABORATORY" + (p.phanMem ? " · " + esc(p.phanMem).toUpperCase() : "") + "</div>" +
           "<h1>" + esc(L(p, "ten")) + "</h1>" +
           '<p class="lead">' + esc(L(p, "moTa")) + "</p>" +
           '<div class="meta">' + (p.phienBan ? "<span>" + T("Phiên bản", "Version") + "<b>v" + esc(p.phienBan) + "</b></span>" : "") +

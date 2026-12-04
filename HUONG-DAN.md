@@ -54,9 +54,9 @@ Sửa `data/bai-viet.js` — trong file có sẵn mẫu. Bài mới nhất tự 
 
 Màu sắc nằm ở đầu file `assets/css/style.css` (bảng màu M5).
 
-## Mục Nghiên cứu (ẩn, cần mật khẩu)
+## Mục Laboratory (ẩn, cần mật khẩu)
 
-Trang `nghien-cuu.html` (menu **Nghiên cứu**) chứa plugin của HOT. Nội dung **không** nằm dạng chữ trong repo công khai này:
+Trang `laboratory.html` (menu **Laboratory**; link cũ `nghien-cuu.html` tự chuyển sang) chứa plugin của HOT. Nội dung **không** nằm dạng chữ trong repo công khai này:
 
 - `data/nghien-cuu.m5k` — danh sách plugin + ảnh, mã hoá AES-256-GCM bằng mật khẩu mục Nghiên cứu.
 - `assets/files/nc-*.m5k` — file .rbz đã mã hoá cùng mật khẩu.

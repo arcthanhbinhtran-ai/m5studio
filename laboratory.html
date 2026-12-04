@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratory — M5 STUDIO</title>
+  <meta name="description" content="Công cụ đang nghiên cứu, dùng nội bộ." data-en="Tools under research, internal use.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=63">
+</head>
+<body data-page="nghiencuu">
+<main class="wrap">
+  <div class="page-top">
+    <div>
+      <h1>Laboratory</h1>
+      <p data-en="Tools being developed with partner offices. Password required.">Công cụ đang phát triển cùng văn phòng đối tác. Cần mật khẩu để xem.</p>
+    </div>
+    <button type="button" class="btn" id="ncKhoaLai" hidden data-en="Lock">Khoá lại</button>
+  </div>
+  <form class="khoa-form nc-form" id="ncForm" autocomplete="off">
+    <label for="ncMk" data-en="Password">Mật khẩu</label>
+    <div class="khoa-row"><div class="khoa-o"><input id="ncMk" type="password" autocomplete="current-password" required>
+      <button type="button" class="khoa-mat" id="ncMat" aria-pressed="false"></button></div>
+      <button type="submit" class="btn main" data-en="Open">Mở</button></div>
+    <p class="note" id="ncTb" aria-live="polite"></p>
+  </form>
+  <div id="ncNoiDung"></div>
+</main>
+<script src="data/cai-dat.js?v=63"></script>
+<script src="data/plugins.js?v=63"></script>
+<script src="assets/js/site.js?v=63"></script>
+</body>
+</html>
