@@ -77,7 +77,7 @@
 
   /* ---------- Đầu trang / chân trang ---------- */
   function dauTrang(trang) {
-    var muc = [["index.html", T("Trang chủ", "Home"), "chu"], ["plugin.html", "Plugin", "plugin"], ["thu-vien.html", T("Thư viện", "Library"), "thuvien"], ["bai-viet.html", T("Bài viết", "Articles"), "baiviet"]];
+    var muc = [["index.html", T("Trang chủ", "Home"), "chu"], ["plugin.html", "Plugin", "plugin"], ["thu-vien.html", T("Thư viện", "Library"), "thuvien"], ["bai-viet.html", T("Bài viết", "Articles"), "baiviet"], ["nghien-cuu.html", T("Nghiên cứu", "Research"), "nghiencuu"]];
     var nav = muc.map(function (m) {
       return '<a href="' + m[0] + '"' + (m[2] === trang ? ' class="on"' : "") + ">" + m[1] + "</a>";
     }).join("");
@@ -536,6 +536,110 @@
     ve();
   }
 
+  /* ---------- Nghiên cứu (mục ẩn) ----------
+     Danh sách plugin nằm trong data/nghien-cuu.m5k, đã mã hoá (M5K1) bằng mật khẩu mục Nghiên cứu.
+     Bản rõ + script đóng gói ở repo riêng home-src/web/nghien-cuu. Nhập đúng mật khẩu thì trình duyệt
+     tự giải mã; mật khẩu nhớ trong phiên (sessionStorage) để tải file, đóng trình duyệt là quên. */
+  function trangNghienCuu() {
+    var form = $("#ncForm"), tb = $("#ncTb"), hop = $("#ncNoiDung"), nutKhoa = $("#ncKhoaLai"), MK = "";
+    $("#ncMat").innerHTML = ICON.mat;
+    $("#ncMat").addEventListener("click", function () {
+      var o = $("#ncMk"), hien = o.type === "password";
+      o.type = hien ? "text" : "password";
+      this.innerHTML = hien ? ICON.matDong : ICON.mat;
+      this.setAttribute("aria-pressed", hien ? "true" : "false");
+    });
+    function taiBuf(u) { return fetch(u, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("tai"); return r.arrayBuffer(); }); }
+    function giaiNhieu(ds, mk) {
+      return Promise.all([].concat(ds).map(taiBuf)).then(function (bufs) {
+        return bufs.reduce(function (pr, b) { return pr.catch(function () { return giaiMa(b, mk); }); }, Promise.reject(new Error("bat-dau")));
+      });
+    }
+    function luuFile(buf, ten) {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([buf], { type: "application/octet-stream" }));
+      a.download = ten;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+    }
+    function ve(d) {
+      hop.innerHTML = d.plugins.map(function (p, i) {
+        var anh = (p.anhChup || []).map(function (a, k) {
+          var chu = EN && p.en && p.en.anhChup && p.en.anhChup[k] ? p.en.anhChup[k] : a.chu;
+          return '<figure class="shot"><img src="' + a.anh + '" alt="' + esc(chu) + '"><figcaption>' + esc(chu) + "</figcaption></figure>";
+        }).join("");
+        return '<section class="nc-plugin" id="' + esc(p.id) + '"><div class="detail"><div>' +
+          '<div class="kicker">' + T("NGHIÊN CỨU", "RESEARCH") + (p.phanMem ? " · " + esc(p.phanMem).toUpperCase() : "") + "</div>" +
+          "<h1>" + esc(L(p, "ten")) + "</h1>" +
+          '<p class="lead">' + esc(L(p, "moTa")) + "</p>" +
+          '<div class="meta">' + (p.phienBan ? "<span>" + T("Phiên bản", "Version") + "<b>v" + esc(p.phienBan) + "</b></span>" : "") +
+            "<span>" + T("Trạng thái", "Status") + '<b class="red">' + T("Nội bộ", "Internal") + "</b></span>" +
+            (p.yeuCau ? "<span>" + T("Dùng cho", "Works with") + "<b>" + esc(L(p, "yeuCau")) + "</b></span>" : "") + "</div>" +
+          (p.khoa ? '<div class="actions"><button type="button" class="btn main" data-tai="' + i + '">' + ICON.tai.replace("<svg", '<svg width="18" height="18"') + T("Tải ", "Download ") + esc(p.tenFile || "") + "</button></div>" +
+            '<form class="khoa-form" data-mk2="' + i + '" hidden autocomplete="off"><label>' + T("File này dùng mật khẩu riêng", "This file has its own password") + "</label>" +
+            '<div class="khoa-row"><div class="khoa-o"><input type="password" required></div><button type="submit" class="btn main">' + T("Mở khoá &amp; tải", "Unlock &amp; download") + "</button></div></form>" +
+            '<p class="note" data-tb="' + i + '">' + (p.cachCai ? T(p.cachCai.vi, p.cachCai.en) : "") + "</p>" : "") +
+          (L(p, "tinhNang") && L(p, "tinhNang").length ? '<ul class="feat">' + L(p, "tinhNang").map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" : "") +
+          '</div><div><img class="nc-the" src="' + p.anh + '" alt="' + esc(p.ten) + '"></div></div>' +
+          (anh ? '<section class="shots"><h2>' + T("Ảnh chụp giao diện", "Screenshots") + '</h2><div class="shot-grid">' + anh + "</div></section>" : "") +
+          "</section>";
+      }).join("");
+      Array.prototype.forEach.call(hop.querySelectorAll("[data-tai]"), function (b) {
+        var i = +b.getAttribute("data-tai"), p = d.plugins[i];
+        var tbi = hop.querySelector('[data-tb="' + i + '"]'), f2 = hop.querySelector('[data-mk2="' + i + '"]');
+        function tai(mk) {
+          tbi.textContent = T("Đang giải mã…", "Decrypting…");
+          return giaiNhieu(p.khoa, mk).then(function (buf) {
+            luuFile(buf, p.tenFile || p.id);
+            tbi.innerHTML = T("Đã tải ", "Downloaded ") + esc(p.tenFile || "") + ". " + (p.cachCai ? T(p.cachCai.vi, p.cachCai.en) : "");
+            f2.hidden = true;
+          });
+        }
+        b.addEventListener("click", function () {
+          tai(MK).catch(function (e) {
+            if (e && e.message === "tai") { tbi.textContent = T("Không tải được file, thử lại sau.", "Could not fetch the file, try again later."); return; }
+            tbi.textContent = ""; f2.hidden = false; f2.querySelector("input").focus();
+          });
+        });
+        f2.addEventListener("submit", function (e) {
+          e.preventDefault();
+          tai(f2.querySelector("input").value).catch(function () { tbi.textContent = T("Sai mật khẩu.", "Wrong password."); });
+        });
+      });
+      var lb = document.createElement("div");
+      lb.className = "lightbox"; lb.innerHTML = "<img alt=\"\">";
+      document.body.appendChild(lb);
+      lb.addEventListener("click", function () { lb.classList.remove("on"); });
+      Array.prototype.forEach.call(hop.querySelectorAll(".shot img, .nc-the"), function (im) {
+        im.addEventListener("click", function () { lb.firstChild.src = im.src; lb.classList.add("on"); });
+      });
+    }
+    function mo(mk, imLang) {
+      if (!window.crypto || !crypto.subtle) { tb.textContent = T("Trình duyệt không hỗ trợ giải mã. Hãy mở web bằng https.", "This browser cannot decrypt. Open the site over https."); return; }
+      tb.textContent = imLang ? "" : T("Đang kiểm tra…", "Checking…");
+      taiBuf("data/nghien-cuu.m5k").then(function (buf) { return giaiMa(buf, mk); })
+        .then(function (b) {
+          var d = JSON.parse(new TextDecoder().decode(b));
+          MK = mk;
+          try { sessionStorage.setItem("m5nc", mk); } catch (e) {}
+          form.hidden = true; nutKhoa.hidden = false; tb.textContent = "";
+          ve(d);
+        })
+        .catch(function (e) {
+          try { sessionStorage.removeItem("m5nc"); } catch (x) {}
+          if (!imLang) tb.textContent = e && e.message === "tai" ? T("Không tải được dữ liệu, thử lại sau.", "Could not load data, try again later.") : T("Sai mật khẩu.", "Wrong password.");
+        });
+    }
+    form.addEventListener("submit", function (e) { e.preventDefault(); mo($("#ncMk").value, false); $("#ncMk").value = ""; });
+    nutKhoa.addEventListener("click", function () {
+      try { sessionStorage.removeItem("m5nc"); } catch (e) {}
+      MK = ""; hop.innerHTML = ""; form.hidden = false; nutKhoa.hidden = true; $("#ncMk").focus();
+    });
+    var nho = null;
+    try { nho = sessionStorage.getItem("m5nc"); } catch (e) {}
+    if (nho) mo(nho, true); else $("#ncMk").focus();
+  }
+
   /* ---------- Bộ đếm lượt xem (GoatCounter, không dùng cookie) ---------- */
   // Mã lấy ở data/cai-dat.js (thongKe.goatcounter). Để trống thì không đếm gì.
   function boDem(trang) {
@@ -580,6 +684,7 @@
   else if (trang === "chitiet") trangChiTiet();
   else if (trang === "thuvien") trangThuVien();
   else if (trang === "baiviet") trangBaiViet();
+  else if (trang === "nghiencuu") trangNghienCuu();
   boDem(trang);
   window.M5_ICON = ICON;
 })();

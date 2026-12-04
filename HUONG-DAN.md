@@ -53,3 +53,14 @@ Sửa `data/bai-viet.js` — trong file có sẵn mẫu. Bài mới nhất tự 
 | `bai-viet.html` | Bài viết |
 
 Màu sắc nằm ở đầu file `assets/css/style.css` (bảng màu M5).
+
+## Mục Nghiên cứu (ẩn, cần mật khẩu)
+
+Trang `nghien-cuu.html` (menu **Nghiên cứu**) chứa plugin của HOT. Nội dung **không** nằm dạng chữ trong repo công khai này:
+
+- `data/nghien-cuu.m5k` — danh sách plugin + ảnh, mã hoá AES-256-GCM bằng mật khẩu mục Nghiên cứu.
+- `assets/files/nc-*.m5k` — file .rbz đã mã hoá cùng mật khẩu.
+
+Bản rõ và script đóng gói nằm ở repo riêng **home-src**, thư mục `web/nghien-cuu/` (`nguon.json`, `dong_goi.py`).
+Cập nhật: sửa `nguon.json` → chạy `NC_PASS='…' python3 dong_goi.py <đường dẫn repo m5studio>` → commit 2 loại file .m5k ở đây.
+Mật khẩu không được ghi vào file nào. Nhập đúng một lần, web nhớ trong phiên trình duyệt; nút **Khoá lại** để xoá.

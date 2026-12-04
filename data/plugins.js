@@ -415,50 +415,5 @@ window.M5_PLUGINS = [
       yeuCau: "Blender 4.2 or newer",
       giaoDien: "Interface language: Vietnamese without diacritics."
     }
-  },
-  {
-    id: "hot-soat-ban-ve",
-    ten: "HOT Soát bản vẽ",
-    moTaNgan: "Soát model SketchUp theo quy định HOT trước khi dựng hồ sơ: tầng, tag, chữ 3D, báo cáo và trang tổng.",
-    moTa: "Quy trình 1 của bộ hồ sơ HOT: mở model, bấm Khảo sát là có ngay danh sách tầng, cao độ sàn, tag và vai trò của từng tag, chữ 3D, mặt cắt. Bấm Đánh giá để soát theo quy định model đầu vào: kết luận ĐẠT / ĐẠT – CẦN SỬA / KHÔNG ĐẠT, nút Chỉ chỗ đưa camera tới đúng đối tượng lỗi. Báo cáo in ra PDF, trạng thái gửi lên trang tổng của nhóm trên Dropbox. Bản thử nội bộ, chưa chạy thử trong SketchUp.",
-    phanMem: "SketchUp",
-    trangThai: "sap-ra-mat",
-    gia: "",
-    phienBan: "0.1.1",
-    luotTai: null,
-    anh: "assets/img/hot-soat-ban-ve-the.svg",
-    anhChup: [],
-    video: "",
-    taiVe: "",
-    khoa: ["assets/files/hot-soat-ban-ve.m5k", "assets/files/hot-soat-ban-ve-2.m5k", "assets/files/hot-soat-ban-ve-3.m5k"],
-    tenFile: "HOT_SoatBanVe_0.1.1.rbz",
-    cachCai: {
-      vi: "Bản thử nội bộ, cần mật khẩu admin. Cài: mở SketchUp → <b>Extensions › Extension Manager › Install Extension</b> → chọn file .rbz vừa tải. Mở bảng ở <b>Extensions › HOT Soát bản vẽ</b>, bấm <b>Chọn gốc</b> để trỏ tới thư mục Dropbox chung.",
-      en: "Internal preview, admin password required. Install: in SketchUp open <b>Extensions › Extension Manager › Install Extension</b> and pick the .rbz. Open the panel from <b>Extensions › HOT Soát bản vẽ</b>."
-    },
-    tinhNang: [
-      "Khảo sát model: tầng, cao độ sàn, tag và vai trò của tag, chữ 3D, mặt cắt",
-      "Không bắt đổi tên tag: tự đoán vai trò, người làm xác nhận, lưu vào model",
-      "Đánh giá tự động 22/29 luật của quy định model đầu vào, còn lại đánh dấu Soát tay",
-      "Kết luận ĐẠT / ĐẠT – CẦN SỬA / KHÔNG ĐẠT, nút Chỉ chỗ tới đúng đối tượng lỗi",
-      "Phiếu trả lời mở bằng Excel: người làm trả lời từng lỗi, trưởng phòng duyệt, nhập lại là đánh giá lại",
-      "Báo cáo HTML (in ra PDF), trạng thái gửi lên TRANG TỔNG trên Dropbox công ty"
-    ],
-    yeuCau: "SketchUp 2023 trở lên",
-    deXuat: false,
-    en: {
-      moTaNgan: "Checks a SketchUp model against HOT's input rules before drawings are made: floors, tags, 3D text, report and team dashboard.",
-      moTa: "Step 1 of the HOT drawing set: Survey lists floors, floor levels, tags and their roles, 3D text and section planes; Evaluate checks the model against the input rules and points the camera at each problem. Internal preview, not yet tested in SketchUp.",
-      tinhNang: [
-        "Model survey: floors, floor levels, tag roles, 3D text, section planes",
-        "No tag renaming needed: roles are guessed, confirmed and stored in the model",
-        "22 of 29 rules checked automatically, the rest marked for manual review",
-        "PASS / PASS – NEEDS FIX / FAIL, with a Show button for each problem",
-        "Excel answer sheet: staff answer each issue, the lead approves, import it back to re-check",
-        "HTML report (print to PDF) and status sent to the team dashboard on Dropbox"
-      ],
-      yeuCau: "SketchUp 2023 or newer",
-      giaoDien: "Interface language: Vietnamese."
-    }
   }
 ];

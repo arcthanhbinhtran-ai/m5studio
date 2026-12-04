@@ -326,3 +326,11 @@ button.btn { font: inherit; cursor: pointer; }
 .chi-admin { display: none !important; }
 body.admin-on .chi-admin { display: inline-flex !important; }
 body.admin-on .chi-khach { display: none !important; }
+
+/* Nghiên cứu (mục ẩn, cần mật khẩu) */
+.nc-form { max-width: 560px; }
+.nc-plugin { border-top: 1px solid var(--line); }
+.nc-plugin:first-child { border-top: 0; }
+.nc-the { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); background: #fff; cursor: zoom-in; display: block; }
+.nc-plugin .detail .actions { grid-template-columns: 1fr; }
+.nc-plugin .shot img { cursor: zoom-in; }
