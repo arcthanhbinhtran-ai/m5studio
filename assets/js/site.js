@@ -536,7 +536,7 @@
     ve();
   }
 
-  /* ---------- Nghiên cứu (mục ẩn) ----------
+  /* ---------- Laboratory (mục ẩn, trang laboratory.html) ----------
      Danh sách plugin nằm trong data/nghien-cuu.m5k, đã mã hoá (M5K1) bằng mật khẩu mục Nghiên cứu.
      Bản rõ + script đóng gói ở repo riêng home-src/web/nghien-cuu. Nhập đúng mật khẩu thì trình duyệt
      tự giải mã; mật khẩu nhớ trong phiên (sessionStorage) để tải file, đóng trình duyệt là quên. */
@@ -617,7 +617,13 @@
     function mo(mk, imLang) {
       if (!window.crypto || !crypto.subtle) { tb.textContent = T("Trình duyệt không hỗ trợ giải mã. Hãy mở web bằng https.", "This browser cannot decrypt. Open the site over https."); return; }
       tb.textContent = imLang ? "" : T("Đang kiểm tra…", "Checking…");
-      taiBuf("data/nghien-cuu.m5k").then(function (buf) { return giaiMa(buf, mk); })
+      // Mỗi mật khẩu một bản mã hoá (nghien-cuu.m5k, nghien-cuu-2.m5k…), số bản ghi ở data/nghien-cuu.json
+      fetch("data/nghien-cuu.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : { so: 1 }; }, function () { return { so: 1 }; })
+        .then(function (cfg) {
+          var ds = ["data/nghien-cuu.m5k"];
+          for (var i = 2; i <= (cfg.so || 1); i++) ds.push("data/nghien-cuu-" + i + ".m5k");
+          return giaiNhieu(ds, mk);
+        })
         .then(function (b) {
           var d = JSON.parse(new TextDecoder().decode(b));
           MK = mk;
