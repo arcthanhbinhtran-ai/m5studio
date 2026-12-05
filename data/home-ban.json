@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.15",
+    "ban": "1.4.16",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Nut Phim tat, hien phim da gan",
+    "ghi_chu": "Bao ve file cong ty: chan mo khi khong co license",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "04e937949caa5f4c29efbc81ff957f5f00ce5737d4f7e111fac90f86b36b632d"
+    "sha256": "3b491891dbedc5d1dd5f5603111e2a0c1ee95041daa75d938944798623e3a388"
   },
   "lite": {
-    "ban": "1.4.15",
+    "ban": "1.4.16",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Nut Phim tat, hien phim da gan",
+    "ghi_chu": "Bao ve file cong ty: chan mo khi khong co license",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "4d1ef430e875838532e8271c21ab4e3262a8daf438af026c0257c996dd51f6f1"
+    "sha256": "ffb86c5b71e253b33fc79d439ae16e9b652e117450ef46bee7835c0387b9a84b"
   }
 }
