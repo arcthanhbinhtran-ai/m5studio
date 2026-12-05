@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.6.1",
+    "ban": "1.6.2",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Vat lieu: to sang mat khi re chuot",
+    "ghi_chu": "Sua loi nut ghim khong luu (pref sang file JSON)",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "e4e1f27aec0c726eaa1d392a0779de6ae2bfea9761588a13cbad4ea12714849c"
+    "sha256": "0ac2e7be659d79ccf55ca03d66caf2bd25c1d2e0035819d2517418aaa4afdfb8"
   },
   "lite": {
-    "ban": "1.6.1",
+    "ban": "1.6.2",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Vat lieu: to sang mat khi re chuot",
+    "ghi_chu": "Sua loi nut ghim khong luu (pref sang file JSON)",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "d62c6a956618b8be64e6f434dd594a5471565cbab32ac8063031e4c6a14b0d1e"
+    "sha256": "735712f7e4b3fa2db5fd687a757285d9691b15982b20bb45b41ff5fade87b564"
   }
 }
