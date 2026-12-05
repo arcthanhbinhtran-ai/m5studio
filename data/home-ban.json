@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.16",
+    "ban": "1.4.17",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Bao ve file cong ty: chan mo khi khong co license",
+    "ghi_chu": "Cua 2D: tha ky hieu cua 2D vao SketchUp, mirror",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "3b491891dbedc5d1dd5f5603111e2a0c1ee95041daa75d938944798623e3a388"
+    "sha256": "ad724acc0bdafabd2ac6331ba67b617146431a79c8b1faca8550109f7cf732df"
   },
   "lite": {
-    "ban": "1.4.16",
+    "ban": "1.4.17",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Bao ve file cong ty: chan mo khi khong co license",
+    "ghi_chu": "Cua 2D: tha ky hieu cua 2D vao SketchUp, mirror",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "ffb86c5b71e253b33fc79d439ae16e9b652e117450ef46bee7835c0387b9a84b"
+    "sha256": "64854addd250363df4945b7ed2ae15fb35b92e3ad9e8bffb8ac19da50b06483b"
   }
 }
