@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.9",
+    "ban": "1.4.10",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Tự chọn Hay dùng (☆ trong Bảng HOME), bật / tắt nhóm và nút áp dụng ngay.",
+    "ghi_chu": "Đổi tên Chui vào mặt thành Deep select.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "20b10ac8be95821c260a5121a42805939a3149208fb1358139f96b39401c69d4"
+    "sha256": "bb83f7743cb8938a923e664cedf6f79aa167070c5491214d2438b2db58bccd0a"
   },
   "lite": {
-    "ban": "1.4.9",
+    "ban": "1.4.10",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Tự chọn Hay dùng (☆ trong Bảng HOME), bật / tắt nhóm và nút áp dụng ngay.",
+    "ghi_chu": "Đổi tên Chui vào mặt thành Deep select.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "5d0eb61ff5c802cda480f11e0fe9eea488edf207990b2a339f559378785d83fd"
+    "sha256": "24ea179caec1b323b27789cfb53af488d5228cf193c76a787f2e07dd46a1aa21"
   }
 }
