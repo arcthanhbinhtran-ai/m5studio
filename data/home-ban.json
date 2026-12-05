@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.4",
+    "ban": "1.4.5",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Từ bản này HOME tự cập nhật.",
+    "ghi_chu": "Space: tầng kiểu HOT (BM, 1ST, 2ND… RF), sửa loại phòng, tạo / nạp file Excel.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "474b511306b7669c5a58b860495e436bdbf3a460d8598b6632ecf4a79385da30"
+    "sha256": "f9da57f351dddbc55ca6f50dfdc8b01d6d241bff2d3c3dcb27df777f6642f53a"
   },
   "lite": {
-    "ban": "1.4.4",
+    "ban": "1.4.5",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Từ bản này HOME tự cập nhật.",
+    "ghi_chu": "Space: tầng kiểu HOT (BM, 1ST, 2ND… RF), sửa loại phòng, tạo / nạp file Excel.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "c8cf74697a056e8f080620bf454c458278703558b75f86e88a0e59f5637b4410"
+    "sha256": "7cc96018bcb27c58b74a030235a21d4b755d7525db67cd9aa239d2e8ce344980"
   }
 }
