@@ -1,4 +1,16 @@
 {
-  "home": { "ban": "1.4.3", "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html", "ghi_chu": "HOT TREE tích hợp sẵn; nút Cài đặt HOME trên toolbar." },
-  "lite": { "ban": "1.4.3", "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html", "ghi_chu": "HOT TREE tích hợp sẵn; nút Cài đặt HOME trên toolbar." }
+  "home": {
+    "ban": "1.4.4",
+    "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
+    "ghi_chu": "Từ bản này HOME tự cập nhật.",
+    "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
+    "sha256": "474b511306b7669c5a58b860495e436bdbf3a460d8598b6632ecf4a79385da30"
+  },
+  "lite": {
+    "ban": "1.4.4",
+    "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
+    "ghi_chu": "Từ bản này HOME tự cập nhật.",
+    "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
+    "sha256": "c8cf74697a056e8f080620bf454c458278703558b75f86e88a0e59f5637b4410"
+  }
 }
