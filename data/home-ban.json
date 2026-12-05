@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.13",
+    "ban": "1.4.14",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Xoay / dời map vật liệu trên mặt, xuyên group",
+    "ghi_chu": "Toolbar doi lien khi tich nut trong Cai dat",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "5babac229aedc6f8dedece4b81b22faf8660e943ecb68acf6278c85f1d8338d0"
+    "sha256": "7fb1de2bf9b261e3d789c4f404072961507d079170013453e3f5230de5ca29ec"
   },
   "lite": {
-    "ban": "1.4.13",
+    "ban": "1.4.14",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Xoay / dời map vật liệu trên mặt, xuyên group",
+    "ghi_chu": "Toolbar doi lien khi tich nut trong Cai dat",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "82a81d65250f6d9b0ac3fe1036b08b959932e43297ca8c1977390078e731b7b1"
+    "sha256": "8872c472e2d3174c2bf2d6ff2e11b11dc09eead538959ef2c681c71235f1e928"
   }
 }
