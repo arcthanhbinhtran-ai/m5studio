@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.10",
+    "ban": "1.4.11",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Đổi tên Chui vào mặt thành Deep select.",
+    "ghi_chu": "Deep select tô sáng gọn hơn; bỏ qua tool cũ còn sót khi cài đè.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "bb83f7743cb8938a923e664cedf6f79aa167070c5491214d2438b2db58bccd0a"
+    "sha256": "ead452803390db828faf4a41b0ea3d63465e9b8f0016c88fe785f4014be00003"
   },
   "lite": {
-    "ban": "1.4.10",
+    "ban": "1.4.11",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Đổi tên Chui vào mặt thành Deep select.",
+    "ghi_chu": "Deep select tô sáng gọn hơn; bỏ qua tool cũ còn sót khi cài đè.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "24ea179caec1b323b27789cfb53af488d5228cf193c76a787f2e07dd46a1aa21"
+    "sha256": "0cb5d86dac923093ebc3c0b93e642208d9de92eb37d7f201ddcb3a972a9ae8b1"
   }
 }
