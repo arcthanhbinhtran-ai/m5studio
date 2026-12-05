@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.7",
+    "ban": "1.4.8",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Thêm: xoay / dời map, HOT fix (chuột phải), đảo mặt xuyên group, chui vào mặt.",
+    "ghi_chu": "HOME Lite không còn nhóm Hồ sơ / 5D+.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "3553aab11ad70fc421846dfb01438bbafb32603a6bf2e6e222526ce343847122"
+    "sha256": "918f0da6fa5986cad7d1351df7e70a87ba1aa1ed9d4acee356283e6e619ccd48"
   },
   "lite": {
-    "ban": "1.4.7",
+    "ban": "1.4.8",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Thêm: xoay / dời map, HOT fix (chuột phải), đảo mặt xuyên group, chui vào mặt.",
+    "ghi_chu": "HOME Lite không còn nhóm Hồ sơ / 5D+.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "fa01324cda7443b2ba8ee111a184c65e8f7b033aeac7ce97074a02c95f2c7680"
+    "sha256": "5af5a44dae81b4a7c4487fc1151366c8fa70504a8d62093e13568c28a76abea6"
   }
 }
