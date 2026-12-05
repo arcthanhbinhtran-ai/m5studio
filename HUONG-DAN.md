@@ -64,3 +64,8 @@ Trang `laboratory.html` (menu **Laboratory**; link cũ `nghien-cuu.html` tự ch
 Bản rõ và script đóng gói nằm ở repo riêng **home-src**, thư mục `web/nghien-cuu/` (`nguon.json`, `dong_goi.py`).
 Cập nhật: sửa `nguon.json` → chạy `NC_PASS=$'mật khẩu 1\nmật khẩu 2' python3 dong_goi.py <đường dẫn repo m5studio>` (mỗi dòng một mật khẩu, mỗi mật khẩu một bản mã hoá) → commit 2 loại file .m5k ở đây.
 Mật khẩu không được ghi vào file nào. Nhập đúng một lần, web nhớ trong phiên trình duyệt; nút **Khoá lại** để xoá.
+
+## Bản mới của HOME
+
+`data/home-ban.json` ghi bản mới nhất của HOME (`home`) và HOME Lite (`lite`) + link tải. Nút **Kiểm tra cập nhật**
+trong HOME đọc file này. Phát hành bản mới: đóng gói lại Laboratory (dong_goi.py) rồi nâng số `ban` ở đây.
