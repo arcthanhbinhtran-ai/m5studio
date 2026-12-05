@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.17",
+    "ban": "1.5.7",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Cua 2D: tha ky hieu cua 2D vao SketchUp, mirror",
+    "ghi_chu": "Doi so phien ban sang 1.5.7 (patch cuon moc .10 len minor)",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "ad724acc0bdafabd2ac6331ba67b617146431a79c8b1faca8550109f7cf732df"
+    "sha256": "92d6b6644b029a636aa89a1057489e2b9b2ed6e30f7e35f8cec08e9509f187ca"
   },
   "lite": {
-    "ban": "1.4.17",
+    "ban": "1.5.7",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Cua 2D: tha ky hieu cua 2D vao SketchUp, mirror",
+    "ghi_chu": "Doi so phien ban sang 1.5.7 (patch cuon moc .10 len minor)",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "64854addd250363df4945b7ed2ae15fb35b92e3ad9e8bffb8ac19da50b06483b"
+    "sha256": "1181393d8332e36c046b77bdb35f8f1f82a4e2434037f7206c92413c3b87dbc9"
   }
 }
