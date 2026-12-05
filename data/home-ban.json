@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.6.2",
+    "ban": "1.6.3",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Sua loi nut ghim khong luu (pref sang file JSON)",
+    "ghi_chu": "Cua 2D: them loai + net dut + nhap co; Ky hieu: mirror khong nguoc chu",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "0ac2e7be659d79ccf55ca03d66caf2bd25c1d2e0035819d2517418aaa4afdfb8"
+    "sha256": "91bb8c6b7e24e49aae3ea168b7b6d8a23217788cf8fc81d00b93ffd093f25173"
   },
   "lite": {
-    "ban": "1.6.2",
+    "ban": "1.6.3",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Sua loi nut ghim khong luu (pref sang file JSON)",
+    "ghi_chu": "Cua 2D: them loai + net dut + nhap co; Ky hieu: mirror khong nguoc chu",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "735712f7e4b3fa2db5fd687a757285d9691b15982b20bb45b41ff5fade87b564"
+    "sha256": "3085d22992ae155373bca800bab28423304d8f3b8a834657f4d6b4f375fdb2c5"
   }
 }
