@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.8",
+    "ban": "1.4.9",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME Lite không còn nhóm Hồ sơ / 5D+.",
+    "ghi_chu": "Tự chọn Hay dùng (☆ trong Bảng HOME), bật / tắt nhóm và nút áp dụng ngay.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "918f0da6fa5986cad7d1351df7e70a87ba1aa1ed9d4acee356283e6e619ccd48"
+    "sha256": "20b10ac8be95821c260a5121a42805939a3149208fb1358139f96b39401c69d4"
   },
   "lite": {
-    "ban": "1.4.8",
+    "ban": "1.4.9",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME Lite không còn nhóm Hồ sơ / 5D+.",
+    "ghi_chu": "Tự chọn Hay dùng (☆ trong Bảng HOME), bật / tắt nhóm và nút áp dụng ngay.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "5af5a44dae81b4a7c4487fc1151366c8fa70504a8d62093e13568c28a76abea6"
+    "sha256": "5d0eb61ff5c802cda480f11e0fe9eea488edf207990b2a339f559378785d83fd"
   }
 }
