@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.11",
+    "ban": "1.4.12",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Deep select tô sáng gọn hơn; bỏ qua tool cũ còn sót khi cài đè.",
+    "ghi_chu": "Cài đặt: tích là toolbar HOME đổi ngay.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "ead452803390db828faf4a41b0ea3d63465e9b8f0016c88fe785f4014be00003"
+    "sha256": "cbd9defdb4c3300dc11ee7176a5b3acf71e594d8c69e29493642c2594b517a82"
   },
   "lite": {
-    "ban": "1.4.11",
+    "ban": "1.4.12",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Deep select tô sáng gọn hơn; bỏ qua tool cũ còn sót khi cài đè.",
+    "ghi_chu": "Cài đặt: tích là toolbar HOME đổi ngay.",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "0cb5d86dac923093ebc3c0b93e642208d9de92eb37d7f201ddcb3a972a9ae8b1"
+    "sha256": "cae896cf93ce6ad25403ee65eda9daec2270f24f4b0f8dd4ad1b0d2c1fcf2db3"
   }
 }
