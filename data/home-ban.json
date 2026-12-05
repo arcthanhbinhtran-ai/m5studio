@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.4.14",
+    "ban": "1.4.15",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Toolbar doi lien khi tich nut trong Cai dat",
+    "ghi_chu": "Nut Phim tat, hien phim da gan",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "7fb1de2bf9b261e3d789c4f404072961507d079170013453e3f5230de5ca29ec"
+    "sha256": "04e937949caa5f4c29efbc81ff957f5f00ce5737d4f7e111fac90f86b36b632d"
   },
   "lite": {
-    "ban": "1.4.14",
+    "ban": "1.4.15",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Toolbar doi lien khi tich nut trong Cai dat",
+    "ghi_chu": "Nut Phim tat, hien phim da gan",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "8872c472e2d3174c2bf2d6ff2e11b11dc09eead538959ef2c681c71235f1e928"
+    "sha256": "4d1ef430e875838532e8271c21ab4e3262a8daf438af026c0257c996dd51f6f1"
   }
 }
