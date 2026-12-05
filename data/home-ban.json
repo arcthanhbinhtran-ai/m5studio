@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.6.3",
+    "ban": "1.6.4",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Cua 2D: them loai + net dut + nhap co; Ky hieu: mirror khong nguoc chu",
+    "ghi_chu": "Xoa vat lieu: 3 che do click/ctrl/alt, to sang dung",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "91bb8c6b7e24e49aae3ea168b7b6d8a23217788cf8fc81d00b93ffd093f25173"
+    "sha256": "585f7088b7306ab798d9e73e96a899833d908a06e94e7e3d70c018bc6090b730"
   },
   "lite": {
-    "ban": "1.6.3",
+    "ban": "1.6.4",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Cua 2D: them loai + net dut + nhap co; Ky hieu: mirror khong nguoc chu",
+    "ghi_chu": "Xoa vat lieu: 3 che do click/ctrl/alt, to sang dung",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "3085d22992ae155373bca800bab28423304d8f3b8a834657f4d6b4f375fdb2c5"
+    "sha256": "eab844c3ed832daa37c7d7ca4810d1a5b7db83259dea8daca89e4c74bddd2e73"
   }
 }
