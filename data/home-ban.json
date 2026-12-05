@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.5.7",
+    "ban": "1.5.8",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Doi so phien ban sang 1.5.7 (patch cuon moc .10 len minor)",
+    "ghi_chu": "Ky hieu: doc i% + bac chenh cot",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "92d6b6644b029a636aa89a1057489e2b9b2ed6e30f7e35f8cec08e9509f187ca"
+    "sha256": "b71d3ec960f5fbe8f98565ceda491f61e200075fa29ef8786aeb92bcaceae58e"
   },
   "lite": {
-    "ban": "1.5.7",
+    "ban": "1.5.8",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Doi so phien ban sang 1.5.7 (patch cuon moc .10 len minor)",
+    "ghi_chu": "Ky hieu: doc i% + bac chenh cot",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "1181393d8332e36c046b77bdb35f8f1f82a4e2434037f7206c92413c3b87dbc9"
+    "sha256": "115533635731c5904a5828f034ffc78d5c7a62ef36ae1ba27c116f7f7edcb8b8"
   }
 }
