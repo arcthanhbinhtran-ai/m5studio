@@ -122,9 +122,21 @@
     try { if (sessionStorage.getItem("m5admin") === "1") document.body.classList.add("admin-on"); } catch (e) {}
     var b = document.createElement("button");
     b.type = "button"; b.className = "nut-admin"; b.setAttribute("aria-label", "Admin"); b.tabIndex = -1;
+    // Giữ chuột trên ô 5 giây: hiện chữ xám cho biết chỗ bấm và đang bật hay tắt
+    var nhan = document.createElement("span"); nhan.className = "nhan"; b.appendChild(nhan);
+    var hen = null;
+    function capNhatNhan() {
+      nhan.textContent = document.body.classList.contains("admin-on") ? "Admin: đang bật · bấm để tắt" : "Admin · bấm để bật";
+    }
+    b.addEventListener("mouseenter", function () {
+      clearTimeout(hen);
+      hen = setTimeout(function () { capNhatNhan(); b.classList.add("hien"); }, 5000);
+    });
+    b.addEventListener("mouseleave", function () { clearTimeout(hen); b.classList.remove("hien"); });
     b.addEventListener("click", function () {
       var on = document.body.classList.toggle("admin-on");
       try { sessionStorage.setItem("m5admin", on ? "1" : "0"); } catch (e) {}
+      capNhatNhan();
     });
     document.body.appendChild(b);
   }

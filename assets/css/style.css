@@ -322,7 +322,10 @@ button.btn { font: inherit; cursor: pointer; }
 .khoa-mat:focus-visible { outline: 2px solid var(--accent); }
 
 /* Nút ẩn admin: ô trong suốt 28x28 ở góc trái dưới */
-.nut-admin { position: fixed; left: 0; bottom: 0; width: 28px; height: 28px; padding: 0; border: 0; background: transparent; opacity: 0; cursor: default; z-index: 50; }
+.nut-admin { position: fixed; left: 0; bottom: 0; width: 28px; height: 28px; padding: 0; border: 0; background: transparent; overflow: visible; cursor: default; z-index: 50; }
+/* Giữ chuột trên ô 5 giây thì hiện chữ xám nhỏ (chỉ admin biết chỗ) */
+.nut-admin .nhan { position: absolute; left: 6px; bottom: 6px; padding: 3px 6px; border-radius: 4px; background: rgba(0,0,0,.6); color: #8a8a8a; font-size: 11px; line-height: 1; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .4s; }
+.nut-admin.hien .nhan { opacity: 1; }
 .chi-admin { display: none !important; }
 body.admin-on .chi-admin { display: inline-flex !important; }
 body.admin-on .chi-khach { display: none !important; }
