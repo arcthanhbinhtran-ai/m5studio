@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.5.9",
+    "ban": "1.6.0",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Ky hieu: mui ten dai+den, gach cheo day",
+    "ghi_chu": "Xoa vat lieu: click ca khoi, them Xoa sach; nhan phim Mac",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "22e88974cb205527a4589de1f479c00478fee85c54d0998326ac0577e97df6ab"
+    "sha256": "76f8bab395688a338b19f496c1c81e457fabad7f0ff7f9a44c7932197a4fd3e5"
   },
   "lite": {
-    "ban": "1.5.9",
+    "ban": "1.6.0",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Ky hieu: mui ten dai+den, gach cheo day",
+    "ghi_chu": "Xoa vat lieu: click ca khoi, them Xoa sach; nhan phim Mac",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "cc0e0ef8100fc2430091c08f9dea4af31758cab4e769ea76b83dceb6c92d44ac"
+    "sha256": "19582012e360419077c17d5bc9911afdde50da187ba0cfc11a1df727a30fc4e8"
   }
 }
