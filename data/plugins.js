@@ -436,6 +436,7 @@ window.M5_PLUGINS = [
     taiVe: "",
     khoa: ["assets/files/phanlo.m5k"],
     tenFile: "PHANLO_v1.2.zip",
+    huongDan: "assets/docs/PHANLO_HuongDan.pdf",
     cachCai: {
       vi: "Bản thử cho admin, cần mật khẩu. Cài: giải nén → trong AutoCAD gõ <b>APPLOAD</b> → chọn <b>TL_PHANLO.lsp</b> → gõ <b>PHANLO</b>. Hướng dẫn PDF có trong file zip.",
       en: "Preview build for admins, password required. Install: unzip → in AutoCAD type <b>APPLOAD</b> → pick <b>TL_PHANLO.lsp</b> → type <b>PHANLO</b>. A PDF guide is inside the zip."
