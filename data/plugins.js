@@ -415,5 +415,55 @@ window.M5_PLUGINS = [
       yeuCau: "Blender 4.2 or newer",
       giaoDien: "Interface language: Vietnamese without diacritics."
     }
+  },
+  {
+    id: "phanlo",
+    ten: "M5 PHÂN LÔ",
+    moTaNgan: "LISP quy hoạch phân lô: tạo ranh lô nhỏ từ hatch, đánh số, nhãn + dim, block tròn lô lớn, thống kê Excel.",
+    moTa: "Từ bản vẽ chỉ có hatch lô lớn và đường chia lô, PHANLO tự cắt ra ranh từng lô nhỏ, đánh số theo đường đi, đặt nhãn lô tự xoay theo cạnh dài nhất kèm kích thước, nạp block tròn NHÃN LÔ TRÒN cho từng lô lớn (diện tích, tầng cao, MĐXD, HSSDĐ, số lô) và xuất bảng thống kê ra Excel. Làm theo 5 bước trên một bảng lệnh.",
+    phanMem: "AutoCAD",
+    trangThai: "sap-ra-mat",
+    gia: "",
+    phienBan: "1.2",
+    luotTai: null,
+    anh: "assets/img/phanlo-bang.png",
+    anhChup: [
+      { anh: "assets/img/phanlo-ranh-lo.png", chu: "Bước 1: từ hatch lô lớn ra ranh từng lô nhỏ" },
+      { anh: "assets/img/phanlo-nhan-lo.png", chu: "Bước 2: nhãn lô tự xoay theo cạnh dài nhất, kèm kích thước" },
+      { anh: "assets/img/phanlo-block-tron.png", chu: "Bước 4: block tròn lô lớn tự điền diện tích, số lô" }
+    ],
+    video: "",
+    taiVe: "",
+    khoa: ["assets/files/phanlo.m5k"],
+    tenFile: "PHANLO_v1.2.zip",
+    cachCai: {
+      vi: "Bản thử cho admin, cần mật khẩu. Cài: giải nén → trong AutoCAD gõ <b>APPLOAD</b> → chọn <b>TL_PHANLO.lsp</b> → gõ <b>PHANLO</b>. Hướng dẫn PDF có trong file zip.",
+      en: "Preview build for admins, password required. Install: unzip → in AutoCAD type <b>APPLOAD</b> → pick <b>TL_PHANLO.lsp</b> → type <b>PHANLO</b>. A PDF guide is inside the zip."
+    },
+    tinhNang: [
+      "Tạo ranh lô nhỏ từ hatch lô lớn + đường chia lô (3.600 lô trong vài giây)",
+      "Đánh số lô theo đường đi, ký hiệu khu tự động",
+      "Nhãn lô tự xoay theo cạnh dài nhất, tự co cho vừa lô, khoá tỉ lệ 3 trục",
+      "Kích thước cạnh lô (dim) tự động",
+      "Block tròn NHÃN LÔ TRÒN: diện tích, tầng cao, MĐXD, HSSDĐ, số lô",
+      "Xuất Excel + bảng thống kê đầu hồi / giữa dãy"
+    ],
+    yeuCau: "AutoCAD 2021 trở lên (bản đầy đủ)",
+    deXuat: false,
+    en: {
+      moTaNgan: "Subdivision LISP: small-lot boundaries from hatches, numbering, labels + dims, round block per block, Excel stats.",
+      moTa: "From a drawing with only large-block hatches and dividing lines, PHANLO cuts out each small lot, numbers lots along a path, places lot labels rotated to the longest edge with dimensions, fills a round block for each large block (area, floors, coverage, FAR, lot count) and exports statistics to Excel. Five steps in one dialog.",
+      tinhNang: [
+        "Small-lot boundaries from large-block hatches + dividing lines",
+        "Lot numbering along a path, automatic block codes",
+        "Labels rotated to the longest edge, scaled to fit, uniform scale locked",
+        "Automatic lot edge dimensions",
+        "Round block per large block: area, floors, coverage, FAR, lot count",
+        "Excel export + corner / mid-row statistics table"
+      ],
+      yeuCau: "AutoCAD 2021 or newer (full version)",
+      anhChup: ["Step 1: small-lot boundaries from large-block hatches", "Step 2: labels rotated to the longest edge, with dimensions", "Step 4: round block filled with area and lot count"],
+      giaoDien: "Interface language: Vietnamese."
+    }
   }
 ];
