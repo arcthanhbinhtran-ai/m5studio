@@ -268,7 +268,7 @@ def ve_ket(im, t):
     y = by + bh + 70
     for s, f, c in [
         ("Tải miễn phí tại", F_TXT, LBL),
-        ("arcthanhbinhtran-ai.github.io/m5studio", F_TITLE, TXT),
+        ("m5studiovn.github.io", F_TITLE, TXT),
     ]:
         d.text(((W - d.textlength(s, font=f)) / 2, y), s, font=f, fill=c)
         y += int(f.size * 1.35)

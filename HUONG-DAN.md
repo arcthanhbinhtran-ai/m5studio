@@ -2,6 +2,11 @@
 
 Web tĩnh, không cần máy chủ. Mở `index.html` bằng trình duyệt là xem được.
 
+## Địa chỉ web và repo (từ 07/12/2026)
+- Web: **https://m5studiovn.github.io** — repo `m5studiovn/m5studiovn.github.io` (tổ chức GitHub `m5studiovn`). Mọi thay đổi web đẩy vào repo này.
+- Repo cũ `arcthanhbinhtran-ai/m5studio` chỉ còn trang chuyển hướng để link cũ `arcthanhbinhtran-ai.github.io/m5studio/...` (kể cả link từng plugin) tự nhảy sang địa chỉ mới. **Không đẩy code web vào repo cũ.**
+- Ngoại lệ: plugin HOME bản đã cài vẫn đọc `data/home-ban.json` ở địa chỉ cũ. Khi cập nhật `data/home-ban.json` ở đây, chép **cùng file** đó vào `data/home-ban.json` của repo cũ cho đến khi mọi máy dùng HOME bản trỏ địa chỉ mới.
+
 ## Thêm hoặc sửa plugin
 
 Chỉ sửa **một file**: `data/plugins.js` (mở bằng Notepad cũng được).
@@ -18,7 +23,7 @@ Trạng thái giá (`trangThai`): `"mien-phi"`, `"pro"` (ghi giá ở ô `gia`),
 
 Web có nút **VI / EN** ở đầu trang. **Mặc định là tiếng Anh**; bấm **VI** là đổi sang tiếng Việt và web nhớ lựa chọn
 cho lần sau. Link chia sẻ cho người Việt: thêm `?lang=vi`, ví dụ
-`https://arcthanhbinhtran-ai.github.io/m5studio/chi-tiet.html?id=m5-do-dac&lang=vi`.
+`https://m5studiovn.github.io/chi-tiet.html?id=m5-do-dac&lang=vi`.
 
 - Chữ tiếng Anh của plugin nằm trong ô `en: { ... }` của từng plugin trong `data/plugins.js`
   (mô tả, tính năng, chú thích ảnh). Ô nào thiếu thì web dùng tiếng Việt.
