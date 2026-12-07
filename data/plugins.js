@@ -379,17 +379,17 @@ window.M5_PLUGINS = [
     phanMem: "Blender",
     trangThai: "sap-ra-mat",
     gia: "",
-    phienBan: "0.9",
+    phienBan: "1.0",
     luotTai: null,
     anh: "assets/img/m5-scene-tools-the.png",
     anhChup: [],
     video: "",
     taiVe: "",
     khoa: ["assets/files/m5-scene-tools.m5k"],
-    tenFile: "M5_Scene_Tools_v0.9.zip",
+    tenFile: "M5_Scene_Tools_v1.0.zip",
     cachCai: {
-      vi: "Bản thử cho admin, cần mật khẩu. Cài: Blender → Edit → Preferences → Add-ons → <b>Install from Disk</b> → chọn file .zip → tick bật. Trong 3D Viewport bấm <b>N</b>, mở tab <b>M5 Scene</b> / <b>M5 Khoi</b>.",
-      en: "Preview build for admins, password required. Install: Blender → Edit → Preferences → Add-ons → <b>Install from Disk</b> → pick the .zip → enable. Press <b>N</b> in the 3D Viewport, open the <b>M5 Scene</b> / <b>M5 Khoi</b> tabs."
+      vi: "Bản thử cho admin, cần mật khẩu. Cài: Blender → Edit → Preferences → Add-ons → <b>Install from Disk</b> → chọn file .zip → tick bật. Trong 3D Viewport bấm <b>N</b>, mở tab <b>M5 Scene</b> / <b>M5 Khối</b>.",
+      en: "Preview build for admins, password required. Install: Blender → Edit → Preferences → Add-ons → <b>Install from Disk</b> → pick the .zip → enable. Press <b>N</b> in the 3D Viewport, open the <b>M5 Scene</b> / <b>M5 Khối</b> tabs."
     },
     tinhNang: [
       "Scene giống SketchUp: lưu camera, ẩn/hiện, phương án, ngày/đêm — bấm là chuyển",
@@ -397,7 +397,8 @@ window.M5_PLUGINS = [
       "Cam đi theo chuột, cam ngang tầm mắt 1,2–1,5 m, không chúc / nghiêng",
       "Cut view: chỉnh từng 5 cm, xem giới hạn cắt ngay trên khung nhìn",
       "Bảng toạ độ, góc xoay, tiêu cự, shift của camera — sửa trực tiếp",
-      "Tab Khối: đưa gốc về giữa khối, sửa kích thước X/Y/Z theo mm hoặc m"
+      "Tab Khối: đưa gốc về giữa khối, sửa kích thước X/Y/Z theo mm hoặc m",
+      "Giao diện Việt / Anh, đổi bằng một nút"
     ],
     yeuCau: "Blender 4.2 trở lên",
     deXuat: false,
@@ -410,10 +411,95 @@ window.M5_PLUGINS = [
         "Fly camera with the mouse, eye-level camera at 1.2–1.5 m, no tilt",
         "Cut view in 5 cm steps, with limits shown in the viewport",
         "Camera position, rotation, focal length and shift panel",
-        "Block tab: origin to centre, edit X/Y/Z size in mm or m"
+        "Block tab: origin to centre, edit X/Y/Z size in mm or m",
+        "Vietnamese / English interface, one-click switch"
       ],
       yeuCau: "Blender 4.2 or newer",
-      giaoDien: "Interface language: Vietnamese without diacritics."
+      giaoDien: "Interface language: Vietnamese or English (switchable)."
+    }
+  },
+  {
+    id: "m5-blender-su",
+    ten: "M5 BLENDER SU",
+    moTaNgan: "Chép – dán 2 chiều SketchUp ↔ Blender: giữ vật liệu, texture, UV, group lồng nhau và Tag.",
+    moTa: "Chọn đối tượng trong SketchUp, sang Blender bấm Ctrl+V là có model kèm vật liệu, texture, UV và cây group / component (thành collection lồng nhau). Ctrl+Shift+V dán đúng vị trí. Chiều ngược lại: chọn trong Blender bấm Ctrl+C, sang SketchUp dán, collection thành group có tên. Đồng bộ Tag (Layer) của SketchUp với collection của Blender, kèm bộ phím điều hướng Blender kiểu SketchUp.",
+    phanMem: "Blender",
+    trangThai: "sap-ra-mat",
+    gia: "",
+    phienBan: "1.3.0",
+    luotTai: null,
+    anh: "assets/img/m5-blender-su-the.svg",
+    anhChup: [],
+    video: "",
+    taiVe: "",
+    khoa: ["assets/files/m5-blender-su.m5k"],
+    tenFile: "M5_Blender_SU_v1.3.0.zip",
+    cachCai: {
+      vi: "Bản thử cho admin, cần mật khẩu. File .zip gồm 2 phần. Blender: Edit → Preferences → Add-ons → <b>Install from Disk</b> → chọn <b>Blender/m5_blender_su.zip</b> → tick bật (Sidebar › <b>M5 SU</b>). SketchUp: Extensions → Extension Manager → <b>Install Extension</b> → chọn <b>SketchUp/M5_Blender_SU.rbz</b>; gán Ctrl+V / Ctrl+Shift+V cho lệnh dán từ Blender.",
+      en: "Preview build for admins, password required. The .zip has 2 parts. Blender: Edit → Preferences → Add-ons → <b>Install from Disk</b> → pick <b>Blender/m5_blender_su.zip</b> → enable (Sidebar › <b>M5 SU</b>). SketchUp: Extensions → Extension Manager → <b>Install Extension</b> → pick <b>SketchUp/M5_Blender_SU.rbz</b>; map Ctrl+V / Ctrl+Shift+V to the paste-from-Blender commands."
+    },
+    tinhNang: [
+      "SketchUp → Blender: Ctrl+V dán tại con trỏ 3D, Ctrl+Shift+V dán đúng vị trí",
+      "Chế độ Basic / Full: Full giữ texture, UV, độ trong, thông số PBR",
+      "Group / component lồng nhau thành collection lồng nhau",
+      "Blender → SketchUp: Ctrl+C, collection thành group có tên, giữ vật liệu và UV",
+      "Đồng bộ Tag (Layer) SketchUp ↔ collection Blender, giữ màu tag",
+      "Cài một chạm bộ phím điều hướng Blender kiểu SketchUp"
+    ],
+    yeuCau: "Blender 4.2 trở lên · SketchUp 2017 trở lên",
+    deXuat: false,
+    en: {
+      moTaNgan: "Two-way SketchUp ↔ Blender copy-paste: materials, textures, UVs, nested groups and Tags.",
+      moTa: "Select objects in SketchUp, press Ctrl+V in Blender and the model arrives with materials, textures, UVs and its group / component tree as nested collections. Ctrl+Shift+V pastes in place. The other way: select in Blender, Ctrl+C, paste in SketchUp; collections become named groups. SketchUp Tags (Layers) sync with Blender collections, plus a SketchUp-style navigation keymap for Blender.",
+      tinhNang: [
+        "SketchUp → Blender: Ctrl+V at the 3D cursor, Ctrl+Shift+V in place",
+        "Basic / Full modes: Full keeps textures, UVs, opacity, PBR values",
+        "Nested groups / components become nested collections",
+        "Blender → SketchUp: Ctrl+C, collections become named groups, materials and UVs kept",
+        "SketchUp Tags (Layers) ↔ Blender collections sync, tag colours kept",
+        "One-click SketchUp-style navigation keymap for Blender"
+      ],
+      yeuCau: "Blender 4.2 or newer · SketchUp 2017 or newer",
+      giaoDien: "Interface language: English."
+    }
+  },
+  {
+    id: "m5-link-sb",
+    ten: "M5 LINK SB",
+    moTaNgan: "Liên kết SketchUp ↔ Blender bằng 2 nút: Nhận từ SketchUp, Gửi sang SketchUp.",
+    moTa: "Bản gọn của cầu nối: không cần nhớ phím tắt, chỉ 2 nút trên thanh tiêu đề khung 3D của Blender. Nhận từ SketchUp đưa model kèm vật liệu, texture và Tag (thành collection có màu); Gửi sang SketchUp đưa đối tượng đang chọn về lại SketchUp.",
+    phanMem: "Blender",
+    trangThai: "sap-ra-mat",
+    gia: "",
+    phienBan: "1.2.0",
+    luotTai: null,
+    anh: "assets/img/m5-link-sb-the.svg",
+    anhChup: [],
+    video: "",
+    taiVe: "",
+    khoa: ["assets/files/m5-link-sb.m5k"],
+    tenFile: "M5_Link_SB_v1.2.0.zip",
+    cachCai: {
+      vi: "Bản thử cho admin, cần mật khẩu. File .zip gồm 2 phần. Blender: Edit → Preferences → Add-ons → <b>Install from Disk</b> → chọn <b>Blender/m5_link_sb.zip</b> → tick bật (nút ở thanh tiêu đề khung 3D và Sidebar › <b>M5 Link SB</b>). SketchUp: Extensions → Extension Manager → <b>Install Extension</b> → chọn <b>SketchUp/M5_Link_SB.rbz</b>.",
+      en: "Preview build for admins, password required. The .zip has 2 parts. Blender: Edit → Preferences → Add-ons → <b>Install from Disk</b> → pick <b>Blender/m5_link_sb.zip</b> → enable (buttons in the 3D View header and Sidebar › <b>M5 Link SB</b>). SketchUp: Extensions → Extension Manager → <b>Install Extension</b> → pick <b>SketchUp/M5_Link_SB.rbz</b>."
+    },
+    tinhNang: [
+      "2 nút: Nhận từ SketchUp / Gửi sang SketchUp, không cần phím tắt",
+      "Giữ vật liệu, texture, UV",
+      "Tag SketchUp thành collection Blender có màu, gửi về giữ màu tag"
+    ],
+    yeuCau: "Blender 4.2 trở lên · SketchUp 2023 trở lên",
+    deXuat: false,
+    en: {
+      moTaNgan: "SketchUp ↔ Blender link with 2 buttons: Receive from SketchUp, Send to SketchUp.",
+      moTa: "The compact bridge: no shortcuts to remember, just 2 buttons in Blender's 3D View header. Receive brings the model in with materials, textures and Tags (as coloured collections); Send pushes the selected objects back to SketchUp.",
+      tinhNang: [
+        "2 buttons: Receive from SketchUp / Send to SketchUp, no shortcuts",
+        "Keeps materials, textures, UVs",
+        "SketchUp Tags become coloured Blender collections and back"
+      ],
+      yeuCau: "Blender 4.2 or newer · SketchUp 2023 or newer",
+      giaoDien: "Interface language: Vietnamese."
     }
   },
   {

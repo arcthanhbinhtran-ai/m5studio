@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#202023"/>
+  <!-- khoi SketchUp (trai) <-> khoi Blender (phai), mui ten 2 chieu -->
+  <g fill="none" stroke="#D63A34" stroke-width="3" stroke-linejoin="round">
+    <polygon points="60,120 110,95 160,120 110,145" fill="#D63A34" fill-opacity="0.15"/>
+    <polygon points="60,120 110,145 110,195 60,170" fill="#D63A34" fill-opacity="0.38"/>
+    <polygon points="160,120 110,145 110,195 160,170" fill="#D63A34" fill-opacity="0.65"/>
+  </g>
+  <g fill="none" stroke="#EEEEF0" stroke-width="3" stroke-linejoin="round">
+    <polygon points="240,120 290,95 340,120 290,145" fill="#EEEEF0" fill-opacity="0.12"/>
+    <polygon points="240,120 290,145 290,195 240,170" fill="#EEEEF0" fill-opacity="0.3"/>
+    <polygon points="340,120 290,145 290,195 340,170" fill="#EEEEF0" fill-opacity="0.55"/>
+  </g>
+  <g stroke="#4CC38A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="175" y1="132" x2="225" y2="132"/><polyline points="213,121 225,132 213,143"/>
+    <line x1="225" y1="160" x2="175" y2="160"/><polyline points="187,149 175,160 187,171"/>
+  </g>
+  <text x="200" y="262" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#EEEEF0" letter-spacing="3">M5 BLENDER SU</text>
+</svg>
