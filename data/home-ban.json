@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.6.4",
+    "ban": "1.6.5",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Xoa vat lieu: 3 che do click/ctrl/alt, to sang dung",
+    "ghi_chu": "Map theo canh: xoay map thang huong canh chon",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "585f7088b7306ab798d9e73e96a899833d908a06e94e7e3d70c018bc6090b730"
+    "sha256": "57c4367344560fe679bba87e6a514d261b8e06b0e31b1d2040cd53de5e7c4744"
   },
   "lite": {
-    "ban": "1.6.4",
+    "ban": "1.6.5",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Xoa vat lieu: 3 che do click/ctrl/alt, to sang dung",
+    "ghi_chu": "Map theo canh: xoay map thang huong canh chon",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "eab844c3ed832daa37c7d7ca4810d1a5b7db83259dea8daca89e4c74bddd2e73"
+    "sha256": "921d88e848a3e9f8e0ce21396d8d9666e8d1d2f6fb77e91f48a9090e12894dc6"
   }
 }
