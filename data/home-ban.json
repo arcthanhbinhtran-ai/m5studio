@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.6.5",
+    "ban": "1.6.6",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Map theo canh: xoay map thang huong canh chon",
+    "ghi_chu": "Cote: bo quy dinh moc 0.000",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "57c4367344560fe679bba87e6a514d261b8e06b0e31b1d2040cd53de5e7c4744"
+    "sha256": "0d2ca7ab1c1f8a10b0b113ea3efd5efd0908528cb81289910c04761f520eaa57"
   },
   "lite": {
-    "ban": "1.6.5",
+    "ban": "1.6.6",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Map theo canh: xoay map thang huong canh chon",
+    "ghi_chu": "Cote: bo quy dinh moc 0.000",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "921d88e848a3e9f8e0ce21396d8d9666e8d1d2f6fb77e91f48a9090e12894dc6"
+    "sha256": "b6e3ba21caf827283bddc7d0f56c4b422fef0cb56f937c3f3eecfd0865207713"
   }
 }
