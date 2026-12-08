@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.6.7",
+    "ban": "1.6.8",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Lite han 3 thang + them mat khau",
+    "ghi_chu": "Kiem tra truoc 5D+: soat tag theo quy tac 4.6",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "d38c524fa03a926bf70102422cbd43ee27b29cc24a56a7d044df2697c8341a70"
+    "sha256": "8aa8973ab4f08dd9e83e74849b9a6233a7adc40d82402e535e2211cbca863046"
   },
   "lite": {
-    "ban": "1.6.7",
+    "ban": "1.6.8",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Lite han 3 thang + them mat khau",
+    "ghi_chu": "Kiem tra truoc 5D+: soat tag theo quy tac 4.6",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "cceb5cd502fb6d2b172a1493cdc9df9165a74efe3138f457b6b60e108a67c074"
+    "sha256": "2928e0b887d55b8c3e82ea09d0d6c7b0abeb8546527b33b8738a446a7203f6fd"
   }
 }
