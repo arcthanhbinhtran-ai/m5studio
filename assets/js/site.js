@@ -77,7 +77,7 @@
 
   /* ---------- Đầu trang / chân trang ---------- */
   function dauTrang(trang) {
-    var muc = [["index.html", T("Trang chủ", "Home"), "chu"], ["plugin.html", "Plugin", "plugin"], ["thu-vien.html", T("Thư viện", "Library"), "thuvien"], ["bai-viet.html", T("Bài viết", "Articles"), "baiviet"], ["laboratory.html", "Laboratory", "nghiencuu"]];
+    var muc = [["index.html", T("Trang chủ", "Home"), "chu"], ["plugin.html", "Plugin", "plugin"], ["thu-vien.html", T("Thư viện", "Library"), "thuvien"], ["bai-viet.html", T("Bài viết", "Articles"), "baiviet"], ["workshop.html", "Workshop", "workshop"], ["laboratory.html", "Laboratory", "nghiencuu"]];
     var nav = muc.map(function (m) {
       return '<a href="' + m[0] + '"' + (m[2] === trang ? ' class="on"' : "") + ">" + m[1] + "</a>";
     }).join("");
