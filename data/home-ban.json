@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.8.6",
+    "ban": "1.8.7",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME 1.8.6: con tro moi, nguoi/cay vao group, nhan ten phong tu Space, Map (canh dai nhat, goc map, doi bang so), Va mat",
+    "ghi_chu": "HOME 1.8.7: Chia mat nhanh (vanh khuyen / dai), Map ngau nhien, doi map bang phim mui ten, Sua scale map (bang Ty le scale), cac nut Map dung duoc khi chon group",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "8dd08f8141384f9774669cb2f11c0049b176662d66b4dc9f82f3efbb830e73d2"
+    "sha256": "b86b892fcacb464b0254f0a14c4bcb281a9072dfc034c999c66a7988bd92116a"
   },
   "lite": {
-    "ban": "1.8.6",
+    "ban": "1.8.7",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME 1.8.6: con tro moi, nguoi/cay vao group, nhan ten phong tu Space, Map (canh dai nhat, goc map, doi bang so), Va mat",
+    "ghi_chu": "HOME 1.8.7: Chia mat nhanh (vanh khuyen / dai), Map ngau nhien, doi map bang phim mui ten, Sua scale map (bang Ty le scale), cac nut Map dung duoc khi chon group",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "87553e3bf915ffec725d7b3dc8b9821c330678bdff1a46af869fcfe21c49ca31"
+    "sha256": "1fb3688ed2aac4bb83a253bf904c803bbe5394c2d3f6be5d7004b99bfbdb095d"
   }
 }
