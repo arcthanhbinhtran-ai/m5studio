@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.6.8",
+    "ban": "1.8.6",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Kiem tra truoc 5D+: soat tag theo quy tac 4.6",
+    "ghi_chu": "HOME 1.8.6: con tro moi, nguoi/cay vao group, nhan ten phong tu Space, Map (canh dai nhat, goc map, doi bang so), Va mat",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "8aa8973ab4f08dd9e83e74849b9a6233a7adc40d82402e535e2211cbca863046"
+    "sha256": "8dd08f8141384f9774669cb2f11c0049b176662d66b4dc9f82f3efbb830e73d2"
   },
   "lite": {
-    "ban": "1.6.8",
+    "ban": "1.8.6",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "Kiem tra truoc 5D+: soat tag theo quy tac 4.6",
+    "ghi_chu": "HOME 1.8.6: con tro moi, nguoi/cay vao group, nhan ten phong tu Space, Map (canh dai nhat, goc map, doi bang so), Va mat",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "2928e0b887d55b8c3e82ea09d0d6c7b0abeb8546527b33b8738a446a7203f6fd"
+    "sha256": "87553e3bf915ffec725d7b3dc8b9821c330678bdff1a46af869fcfe21c49ca31"
   }
 }
