@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.8.9",
+    "ban": "1.9.0",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME 1.8.9: Tim lenh HOME (F2), bang Phim tat HOME (gan phim nhanh, ap khi tat SketchUp); 1.8.8: cum Den (dat den nhanh, ghi chu den, dem den, ma den)",
+    "ghi_chu": "HOME 1.9.0: ban ma hoa (da ky Trimble)",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "aa1625ade0a37028dc9aac475e64128175472030d25c0743591880e3ca229780"
+    "sha256": "06e496fe868cf480a75df6b7ba5535d00f37979d5d25cc86613f15f7d0c6fbc8"
   },
   "lite": {
-    "ban": "1.8.9",
+    "ban": "1.9.0",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME 1.8.9: Tim lenh HOME (F2), bang Phim tat HOME (gan phim nhanh, ap khi tat SketchUp); 1.8.8: cum Den (dat den nhanh, ghi chu den, dem den, ma den)",
+    "ghi_chu": "HOME 1.9.0: ban ma hoa (da ky Trimble)",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "0ae4796b567e06354f07eeee33c7b8b027a1c39a62f84fffc767d2515ac6ad00"
+    "sha256": "eaacdce07555066ad12b2aa7aae8c7b93fac1e0b12289136eb9fd30a31164382"
   }
 }
