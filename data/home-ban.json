@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.8.7",
+    "ban": "1.8.8",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME 1.8.7: Chia mat nhanh (vanh khuyen / dai), Map ngau nhien, doi map bang phim mui ten, Sua scale map (bang Ty le scale), cac nut Map dung duoc khi chon group",
+    "ghi_chu": "HOME 1.8.8: Den (dat den nhanh bam tran, ghi chu den leader 45, dem den, ma den); 1.8.7: Chia mat nhanh, Map ngau nhien, doi map bang phim mui ten, Sua scale map, nut Map chon group",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "b86b892fcacb464b0254f0a14c4bcb281a9072dfc034c999c66a7988bd92116a"
+    "sha256": "c173546175c977e7b522abff7151641d85567a783e125695529ab3ec767b7912"
   },
   "lite": {
-    "ban": "1.8.7",
+    "ban": "1.8.8",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME 1.8.7: Chia mat nhanh (vanh khuyen / dai), Map ngau nhien, doi map bang phim mui ten, Sua scale map (bang Ty le scale), cac nut Map dung duoc khi chon group",
+    "ghi_chu": "HOME 1.8.8: Den (dat den nhanh bam tran, ghi chu den leader 45, dem den, ma den); 1.8.7: Chia mat nhanh, Map ngau nhien, doi map bang phim mui ten, Sua scale map, nut Map chon group",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "1fb3688ed2aac4bb83a253bf904c803bbe5394c2d3f6be5d7004b99bfbdb095d"
+    "sha256": "486495470b7753b802a31b2a3cde5d98af5350b1d5f96003bb2d6061741e8421"
   }
 }
