@@ -1,16 +1,16 @@
 {
   "home": {
-    "ban": "1.9.3",
+    "ban": "1.9.4",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME 1.9.3: ban ma hoa (da ky Trimble)",
+    "ghi_chu": "HOME 1.9.4: ban ma hoa (da ky Trimble)",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-home.m5k",
-    "sha256": "38da640096012991ecf81c8685f10fa66f3990ea9d2d03c6c3dabb3f50d8b48f"
+    "sha256": "a484b76ec2880c8342614ff63c59b5acb3423e7e866427124f9d4463974d2e08"
   },
   "lite": {
-    "ban": "1.9.3",
+    "ban": "1.9.4",
     "url": "https://arcthanhbinhtran-ai.github.io/m5studio/laboratory.html",
-    "ghi_chu": "HOME 1.9.3: ban ma hoa (da ky Trimble)",
+    "ghi_chu": "HOME 1.9.4: ban ma hoa (da ky Trimble)",
     "tai": "https://arcthanhbinhtran-ai.github.io/m5studio/assets/files/hu-lite.m5k",
-    "sha256": "e5f2a0fe9c353db2fbe833cbcd0300235314f083af75fb86f36c4d9b6fbee44c"
+    "sha256": "105f88a52f60a8f5a9ca57da3702ca02705d8571e64b5404452f53342a82a6d8"
   }
 }
