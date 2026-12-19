@@ -52,10 +52,10 @@ window.M5_THU_VIEN = [
     luotTai: null
   },
   {
-    ten: "VOL 07-A — Bộ cây bụi bản địa (M5_LIB_TREE_SHRUB)",
+    ten: "VOL 07-A — Bộ cây bụi nhiệt đới (M5_LIB_TREE_SHRUB)",
     nhom: "model-3d",
     loai: "Cây bụi · SketchUp",
-    en: { ten: "VOL 07-A — Native shrub set (M5_LIB_TREE_SHRUB)", loai: "Shrubs · SketchUp" },
+    en: { ten: "VOL 07-A — Tropical shrub set (M5_LIB_TREE_SHRUB)", loai: "Shrubs · SketchUp" },
     anh: "assets/img/thu-vien/cay-bui-ban-dia-07a.jpg",
     taiVe: "https://drive.google.com/file/d/1XATcGg3MgvPbF21Ul43NQ67Q3zLLyVqP/view?usp=sharing",
     mienPhi: true,
