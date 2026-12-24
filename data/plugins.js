@@ -101,7 +101,7 @@ window.M5_PLUGINS = [
     phanMem: "AutoCAD",
     trangThai: "mien-phi",
     gia: "",
-    phienBan: "1.5",
+    phienBan: "1.8",
     luotTai: null,
     anh: "assets/img/alo-bo-ban-ve.png",
     anhChup: [
@@ -119,7 +119,8 @@ window.M5_PLUGINS = [
       "Bộ bản vẽ: đánh số, chia nhóm, ghi xuống bản vẽ",
       "Gán field Sheet Set vào khung tên",
       "Tạo, đọc, sửa file sheet set (.dst), vòng Excel",
-      "In PDF cả bộ, mục lục theo nhóm",
+      "In PDF cả bộ chạy ngầm, vẽ tiếp được trong lúc in",
+      "Ghi khung tên, gán field vào file dwg khác mà không cần mở",
       "Tự kiểm tra bản mới"
     ],
     yeuCau: "AutoCAD 2015 – 2027",
@@ -132,7 +133,8 @@ window.M5_PLUGINS = [
         "Drawing list: numbering, grouping, write back to the drawing",
         "Link title blocks to Sheet Set fields",
         "Create, read and edit sheet set files (.dst), Excel round-trip",
-        "Print the whole set to PDF with bookmarks per group",
+        "Print the whole set to PDF in the background while you keep drawing",
+        "Fill title blocks and fields in other DWG files without opening them",
         "Built-in update check"
       ],
       anhChup: [
