@@ -72,8 +72,8 @@ code { font: 600 .95em Consolas, monospace; color: var(--txt); background: var(-
 .that { margin: 34px 0 18px; padding: 18px 20px; background: var(--bg2); border-radius: var(--radius); max-width: 760px; }
 .that h3 { margin: 0 0 10px; font-size: 17px; }
 .that label { display: flex; gap: 10px; padding: 6px 0; color: var(--lbl); cursor: pointer; }
-.video { font-size: 14px; }
-.video a { color: var(--txt); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.xem-them { font-size: 14px; }
+.xem-them a { color: var(--txt); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
 .hs details { margin: 14px 0; border-top: 1px solid var(--bg2); }
 .hs summary { cursor: pointer; padding: 12px 0; font-weight: 700; color: var(--txt); }
 .hai { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
@@ -137,3 +137,18 @@ code { font: 600 .95em Consolas, monospace; color: var(--txt); background: var(-
   .cham { flex: 1 1 100%; order: -1; flex-wrap: wrap; }
   .sua { width: 170px; }
 }
+
+/* video buổi dạy */
+.lop { max-width: 760px; }
+.lop > p { margin: 0 0 12px; }
+.lop .man { margin: 0 0 12px; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #000; scroll-margin-top: 90px; }
+.lop .man[hidden] { display: none; }
+.lop iframe { display: block; width: 100%; height: 100%; border: 0; }
+.lop ul { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--bg2); }
+.lop li + li { border-top: 1px solid var(--line); }
+.lop li a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 16px; color: var(--txt); font-weight: 600; line-height: 1.45; }
+.lop li a:hover { background: var(--field); }
+.lop li a.on { box-shadow: inset 3px 0 0 var(--accent); background: var(--field); }
+.lop li small { flex: none; color: var(--lbl); font-weight: 400; font-size: 13px; }
+@media (max-width: 600px) { .lop li a { display: block; } .lop li small { display: block; margin-top: 2px; } }
+.bai > .xem-them { margin-top: 24px; font-size: 14px; }

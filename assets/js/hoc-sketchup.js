@@ -33,6 +33,18 @@
   }
   function sang(d) { location.hash = bai[dang + d].id; window.scrollTo(0, 0); }
   $("#baiTruoc").onclick = function () { sang(-1); }; $("#baiSau").onclick = function () { sang(1); };
+  /* Video buổi dạy: chỉ tải YouTube khi bấm, chuyển bài thì tắt */
+  function tatVideo() { $$(".lop").forEach(function (l) { var m = $(".man", l); if (m.hidden) return; m.innerHTML = ""; m.hidden = true; $$("a.on", l).forEach(function (x) { x.classList.remove("on"); x.removeAttribute("aria-current"); }); }); }
+  $$(".lop ul").forEach(function (u) {
+    u.addEventListener("click", function (e) {
+      var a = e.target.closest("a"); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); tatVideo();
+      var m = $(".man", u.parentNode), f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + a.dataset.v + "?start=" + a.dataset.tu + "&end=" + a.dataset.den + "&autoplay=1&rel=0&playsinline=1&hl=vi";
+      f.title = $("span", a).textContent; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.referrerPolicy = "strict-origin-when-cross-origin";
+      m.appendChild(f); m.hidden = false; a.classList.add("on"); a.setAttribute("aria-current", "true"); m.scrollIntoView({ block: "center" });
+    });
+  });
+  window.addEventListener("hashchange", tatVideo);
   window.addEventListener("hashchange", moBai);
   document.addEventListener("change", function (e) { if (e.target.matches && e.target.matches("input[type=checkbox][data-nv]")) xong(e.target.dataset.nv, !e.target.checked); });
   $$(".hoi").forEach(function (h) {
