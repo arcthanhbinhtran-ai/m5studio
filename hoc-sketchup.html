@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="Learn SketchUp hands-on — M5 STUDIO">Học SketchUp — M5 STUDIO</title>
+  <meta name="description" content="Học SketchUp bằng cách làm thử ngay trên web: vẽ mặt, Push/Pull, Offset, component, mặt cắt, Solid Tools, CAD sang SketchUp, địa hình, lưới quad. Có chấm từng nhiệm vụ." data-en="Learn SketchUp by doing it in the browser: Push/Pull, Offset, components, sections, Solid Tools, CAD import, terrain and quad modelling, with graded tasks (Vietnamese).">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=69">
+  <link rel="stylesheet" href="assets/css/hoc-sketchup.css?v=69">
+</head>
+<body data-page="workshop">
+<main class="wrap hs">
+  <div class="page-top">
+    <div>
+      <h1 data-en="Learn SketchUp">Học SketchUp</h1>
+      <p data-en="Nine hands-on lessons, in Vietnamese. Draw and push/pull right here, then repeat it in SketchUp.">Chín bài, bài nào cũng làm thử ngay trên trang rồi làm lại trong SketchUp thật.</p>
+    </div>
+    <div class="tien-do" aria-live="polite"><b id="tdSo">0/0</b> nhiệm vụ <span class="thanh"><i id="tdThanh"></i></span></div>
+  </div>
+
+  <div class="hs-khung" lang="vi">
+    <nav class="ds-bai" id="dsBai" aria-label="Danh sách bài"></nav>
+    <div class="noi-dung">
+
+<!-- ================= BÀI 1 ================= -->
+<section class="bai" id="bai-1" data-ten="Thiết lập ban đầu">
+  <h2>Thiết lập ban đầu</h2>
+  <p class="dan">Làm một lần cho mỗi máy. Chỉnh bảng dưới đây như bạn sẽ chỉnh trong SketchUp, rồi bấm Soát thiết lập.</p>
+  <div class="o-tl">
+    <fieldset><legend>Template</legend>
+      <p class="duong">Màn hình chào, mục Create new model</p>
+      <label><input type="radio" name="tl-tem" value="inch"> Architectural, Inches</label>
+      <label><input type="radio" name="tl-tem" value="mm"> Architectural, Millimeters</label>
+      <label><input type="radio" name="tl-tem" value="m"> Simple, Meters</label>
+    </fieldset>
+    <fieldset><legend>Nét hiển thị</legend>
+      <p class="duong">Tray, tab Styles, Edit, biểu tượng đầu tiên</p>
+      <label><input type="checkbox" name="tl-net" value="edges" checked> Edges</label>
+      <label><input type="checkbox" name="tl-net" value="profiles" checked> Profiles</label>
+      <label><input type="checkbox" name="tl-net" value="depth"> Depth cue</label>
+      <label><input type="checkbox" name="tl-net" value="ext" checked> Extension</label>
+      <label><input type="checkbox" name="tl-net" value="end"> Endpoints</label>
+    </fieldset>
+    <fieldset><legend>OpenGL</legend>
+      <p class="duong">Window, Preferences, OpenGL</p>
+      <label>Multisample anti-aliasing
+        <select id="tl-aa"><option>0x</option><option>2x</option><option>4x</option><option>8x</option><option>16x</option></select></label>
+      <label><input type="checkbox" id="tl-fast" checked> Use fast feedback</label>
+      <label><input type="checkbox" id="tl-max" checked> Use maximum texture size</label>
+    </fieldset>
+    <div class="xem-tl"><canvas id="cv1" aria-label="Xem trước nét hiển thị"></canvas><p id="tlMay"></p></div>
+  </div>
+  <p><button class="btn main" id="tlSoat">Soát thiết lập</button></p>
+  <div class="tb" id="tlTb" role="status"></div>
+  <ol class="nv"><li data-nv="1-tem">Template đơn vị milimét</li><li data-nv="1-net">Chỉ bật Edges để file hiển thị nhanh hơn</li><li data-nv="1-gl">OpenGL: khử răng cưa từ 4x, tắt Use maximum texture size</li></ol>
+  <details><summary>Tray nên bật những gì?</summary>
+    <div class="hai"><div><p>Mở bằng phím <kbd>B</kbd> hoặc Window, Default Tray. Thu gọn các mục khi không dùng để màn hình làm việc rộng hơn.</p><p>Tối thiểu cần: Entity Info, Components, Styles, Tags, Scenes, Materials, Outliner.</p></div>
+    <img src="assets/img/hoc-sketchup/tray.webp" alt="Default Tray thu gọn trong SketchUp" loading="lazy"></div></details>
+  <div class="that"><h3>Làm trong SketchUp</h3>
+    <label><input type="checkbox" data-nv="1-t1"> Đặt template milimét làm mặc định (bấm trái tim ở màn hình chào)</label>
+    <label><input type="checkbox" data-nv="1-t2"> Tắt Profiles, Extension trong Styles và lưu lại vào template</label></div>
+</section>
+
+<!-- ================= BÀI 2 ================= -->
+<section class="bai" id="bai-2" data-ten="Vẽ mặt, kéo khối">
+  <h2>Vẽ mặt, kéo khối</h2>
+  <p class="dan">SketchUp dựng hình theo một nhịp: vẽ mặt, kéo mặt thành khối, vẽ tiếp lên khối đó. Dựng căn phòng 4 × 5 m, tường 200, có cửa đi.</p>
+  <div class="ban-ve" id="bv2">
+    <div class="tools" role="toolbar" aria-label="Công cụ">
+      <button data-cu=" " title="Select: bấm vào mặt để xem diện tích">Select<kbd>Space</kbd></button>
+      <button data-cu="R" title="Rectangle: vẽ mặt chữ nhật trên đất hoặc trên một mặt">Rectangle<kbd>R</kbd></button>
+      <button data-cu="P" title="Push/Pull: kéo mặt thành khối, hoặc đẩy vào để khoét">Push/Pull<kbd>P</kbd></button>
+      <button data-cu="F" title="Offset: tạo viền cách đều vào trong mặt">Offset<kbd>F</kbd></button>
+      <button data-cu="O" title="Orbit: xoay góc nhìn. Chuột giữa cũng xoay được">Orbit<kbd>O</kbd></button>
+      <button data-cu="H" title="Pan: dời màn hình">Pan<kbd>H</kbd></button>
+      <span class="gian"></span>
+      <button data-lenh="vua" title="Zoom Extents: thu toàn bộ mô hình vào màn hình">Vừa khung<kbd>Shift Z</kbd></button>
+      <button data-lenh="undo" title="Hoàn tác một bước">Hoàn tác<kbd>Ctrl Z</kbd></button>
+      <button data-lenh="xoa" title="Xoá hết để vẽ lại. Hoàn tác được">Vẽ lại</button>
+    </div>
+    <div class="san"><canvas id="cv2" aria-label="Khung vẽ SketchUp mini"></canvas></div>
+    <form class="vcb"><span class="tb-dong" role="status">Chọn Rectangle rồi bấm xuống mặt đất.</span><label><span class="nhan">Dimensions</span><input type="text" inputmode="text" autocomplete="off" aria-label="Ô kích thước"></label><button class="btn small">Enter</button></form>
+  </div>
+  <div class="giao-viec" id="gv2"></div>
+  <ol class="nv" id="nv2">
+    <li data-nv="2-r">Vẽ nền 4000 × 5000. <span>Bấm <kbd>R</kbd>, bấm một điểm trên đất, gõ <code>4000,5000</code> rồi Enter.</span></li>
+    <li data-nv="2-p">Kéo khối cao 3300. <span>Bấm <kbd>P</kbd>, bấm vào mặt, gõ <code>3300</code> rồi Enter.</span></li>
+    <li data-nv="2-f">Offset mặt trên vào trong 200 để có bề dày tường. <span>Bấm <kbd>F</kbd>, bấm mặt trên, gõ <code>200</code>.</span></li>
+    <li data-nv="2-k">Đẩy phần trong xuống 3200, chừa sàn dày 100. <span>Bấm <kbd>P</kbd>, bấm mặt vừa tạo, kéo xuống, gõ <code>3200</code>.</span></li>
+    <li data-nv="2-c">Vẽ cửa 900 × 2200 sát chân tường. <span>Bấm <kbd>R</kbd>, bấm ở mép dưới tường, gõ <code>900,2200</code>.</span></li>
+    <li data-nv="2-x">Đẩy mặt cửa vào 200 cho thủng tường. <span>Bấm <kbd>P</kbd>, bấm mặt cửa, kéo vào trong hết bề dày tường.</span></li>
+    <li data-nv="2-s">Tự trổ thêm một cửa sổ ở tường bất kỳ, không chạm sàn.</li>
+  </ol>
+  <details><summary>Hay vướng ở đâu?</summary><ul>
+    <li><b>Mặt không kéo được.</b> Push/Pull chỉ ăn với mặt phẳng. Mặt cong đã làm mịn cần plugin Joint Push Pull.</li>
+    <li><b>Không thủng tường.</b> Phải đẩy đúng bằng bề dày tường. Trong SketchUp, rê chuột tới mặt trong của tường để bắt đúng khoảng.</li>
+    <li><b>Lặp lại cùng khoảng kéo.</b> Bấm đúp vào mặt tiếp theo, SketchUp dùng lại khoảng vừa kéo.</li></ul></details>
+  <div class="that"><h3>Làm trong SketchUp</h3>
+    <label><input type="checkbox" data-nv="2-t1"> Dựng lại căn phòng này, gõ kích thước, không ước lượng bằng mắt</label>
+    <label><input type="checkbox" data-nv="2-t2"> Bấm ba lần để chọn cả khối rồi Make Group</label></div>
+  <p class="video">Xem thêm: <a href="https://www.youtube.com/watch?v=IUVg088Z2OM" target="_blank" rel="noopener">Push/Pull, Square One</a> (Trimble SketchUp) · <a href="https://www.youtube.com/watch?v=sPRC5DGnUXc" target="_blank" rel="noopener">Follow Me, Square One</a> (Trimble SketchUp) · <a href="https://www.youtube.com/watch?v=hGOUc8i-TxA" target="_blank" rel="noopener">Getting Started with SketchUp Pro 2025</a> (TheSketchUpEssentials)</p>
+</section>
+
+<!-- ================= BÀI 3 ================= -->
+<section class="bai" id="bai-3" data-ten="Phím tắt">
+  <h2>Phím tắt</h2>
+  <p class="dan">Tay trái giữ phím, tay phải giữ chuột. Mỗi lượt 10 câu: đọc việc cần làm, bấm đúng phím. Trên điện thoại thì chạm vào phím bên dưới.</p>
+  <div class="choi" id="choi">
+    <div class="diem"><span id="chCau">Câu 0/10</span><span id="chDiem">Đúng 0</span><span id="chKy">Cao nhất: chưa có</span></div>
+    <p class="de" id="chDe">Sẵn sàng?</p>
+    <div class="phim" id="chPhim"></div>
+    <p class="tb-dong" id="chTb" role="status"></p>
+    <button class="btn main" id="chBat">Bắt đầu</button>
+  </div>
+  <ol class="nv"><li data-nv="3-choi">Hoàn thành một lượt</li><li data-nv="3-9">Đúng từ 9/10 câu</li></ol>
+  <h3>Nên tự gán thêm</h3>
+  <p>Vào Window, Preferences, Shortcuts. Gõ tên lệnh vào ô Filter, bấm vào ô Add Shortcut, nhấn phím muốn dùng rồi bấm dấu +.</p>
+  <ul class="cot"><li>Make Group</li><li>Explode</li><li>Hide Rest Of Model</li><li>Hide Similar Components</li><li>Parallel Projection</li><li>Hide</li><li>Unhide</li><li>Paste In Place</li></ul>
+  <div class="that"><h3>Làm trong SketchUp</h3><label><input type="checkbox" data-nv="3-t1"> Gán phím cho đủ 8 lệnh trên, rồi bấm Export để lưu file phím tắt mang theo</label></div>
+</section>
+
+<!-- ================= BÀI 4 ================= -->
+<section class="bai" id="bai-4" data-ten="Group và component">
+  <h2>Group và component</h2>
+  <p class="dan">Dựng xong khối nào, Make Group ngay khối đó. Kéo thanh dưới đây để thấy vì sao.</p>
+  <div class="khung3d"><canvas id="cv4a" aria-label="Hai khối cạnh nhau"></canvas>
+    <div class="dk"><div class="seg" id="g4"><button class="on" data-v="0">Chưa group</button><button data-v="1">Đã group</button></div>
+    <label class="keo">Nhấc khối bên trái <input type="range" id="k4" min="0" max="1500" step="50" value="0"></label></div></div>
+  <p class="tb" id="tb4" role="status">Kéo thanh để nhấc khối bên trái lên.</p>
+
+  <h3>Component: sửa một, đổi tất cả</h3>
+  <p>Ghế, cửa, cây lặp lại thì dùng component (phím <kbd>G</kbd>). Bấm vào ghế để chọn, rồi làm từng việc.</p>
+  <div class="ban-ve" id="bv4">
+    <div class="tools" role="toolbar" aria-label="Công cụ component">
+      <button data-cu=" " title="Select: chọn một ghế">Select<kbd>Space</kbd></button>
+      <button data-cu="M" title="Move: bấm vào ghế rồi bấm chỗ mới">Move<kbd>M</kbd></button>
+      <button data-lenh="copy" aria-pressed="false" title="Bật copy khi Move, như nhấn Ctrl trong SketchUp">+ Copy<kbd>Ctrl</kbd></button>
+      <button data-cu="Q" title="Rotate: bấm ghế, rê chuột hoặc gõ góc">Rotate<kbd>Q</kbd></button>
+      <button data-cu="S" title="Scale: bấm ghế, gõ hệ số ví dụ 1.5">Scale<kbd>S</kbd></button>
+      <button data-cu="O" title="Orbit: xoay góc nhìn">Orbit<kbd>O</kbd></button>
+      <span class="gian"></span>
+      <button data-lenh="unique" title="Tách ghế đang chọn thành component riêng">Make Unique</button>
+      <button data-lenh="undo" title="Hoàn tác một bước">Hoàn tác<kbd>Ctrl Z</kbd></button>
+    </div>
+    <div class="san"><canvas id="cv4" aria-label="Khung thao tác component"></canvas>
+      <div class="sua" id="sua4" hidden><b id="s4ten">Component</b><label>Lưng ghế cao <input type="range" id="s4lung" min="200" max="1000" step="50"></label><label>Màu <input type="color" id="s4mau"></label></div></div>
+    <form class="vcb"><span class="tb-dong" role="status">Bấm Move, bật Copy, rồi bấm vào ghế.</span><label><span class="nhan">Length</span><input type="text" autocomplete="off" aria-label="Ô kích thước"></label><button class="btn small">Enter</button></form>
+  </div>
+  <ol class="nv">
+    <li data-nv="4-g">So sánh nhấc khối khi chưa group và đã group</li>
+    <li data-nv="4-m">Copy ghế sang bên 800. <span><kbd>M</kbd>, <kbd>Ctrl</kbd>, bấm ghế, rê theo trục, gõ <code>800</code> rồi Enter.</span></li>
+    <li data-nv="4-x">Nhân tiếp thành dãy 6 ghế. <span>Ngay sau khi copy, gõ <code>x5</code> rồi Enter.</span></li>
+    <li data-nv="4-e">Sửa một ghế, cả dãy đổi theo. <span>Chọn một ghế, kéo thanh Lưng ghế cao.</span></li>
+    <li data-nv="4-u">Make Unique một ghế rồi đổi màu riêng ghế đó.</li>
+    <li data-nv="4-q">Xoay một ghế 90 độ. <span><kbd>Q</kbd>, bấm ghế, gõ <code>90</code>.</span></li>
+  </ol>
+  <details><summary>Bảng Create Component nên chọn gì?</summary><div class="hai"><ul>
+    <li><b>Definition</b>: đặt tên dễ hiểu, ví dụ Ghe_01.</li><li><b>Glue to</b>: thường chọn None.</li><li><b>Always face camera</b>: chỉ dùng cho cây, người dạng ảnh 2D.</li><li><b>Set Component Axes</b>: đặt gốc ở chân vật để dễ đặt và xoay.</li><li><b>Replace selection with component</b>: luôn bật.</li></ul>
+    <img src="assets/img/hoc-sketchup/tao-component.webp" alt="Hộp thoại Create Component" loading="lazy"></div></details>
+  <div class="that"><h3>Làm trong SketchUp</h3><label><input type="checkbox" data-nv="4-t1"> Tạo component ghế, copy 6 bản, sửa một bản và kiểm tra cả 6</label></div>
+  <p class="video">Xem thêm: <a href="https://www.youtube.com/watch?v=02UB70CgT10" target="_blank" rel="noopener">Groups vs Components</a> (TheSketchUpEssentials) · <a href="https://www.youtube.com/watch?v=WuC7YYAnDA8" target="_blank" rel="noopener">Groups vs Components, Square One</a> (Trimble SketchUp) · <a href="https://www.youtube.com/watch?v=Dp3AAhrYbpw" target="_blank" rel="noopener">Quản lý bằng Outliner</a> (TheSketchUpEssentials)</p>
+</section>
+
+<!-- ================= BÀI 5 ================= -->
+<section class="bai" id="bai-5" data-ten="Dựng nhà mẫu 8 bước">
+  <h2>Dựng nhà mẫu 8 bước</h2>
+  <p class="dan">Mô hình này dựng trong SketchUp 2023, mỗi bước xuất nguyên hình học lên đây. Xoay ở bất kỳ bước nào để xem kỹ, rồi mở file mẫu làm theo.</p>
+  <div class="khung3d cao"><canvas id="cv5" aria-label="Nhà mẫu theo từng bước"></canvas>
+    <div class="dk"><button class="btn small" id="b5lui">Bước trước</button><div class="cham" id="b5cham"></div><button class="btn small main" id="b5toi">Bước sau</button></div></div>
+  <div class="buoc-chu" id="b5chu" aria-live="polite"></div>
+  <ol class="nv"><li data-nv="5-xem">Đi hết 8 bước</li><li data-nv="5-hoi">Trả lời đúng câu hỏi dưới đây</li></ol>
+  <div class="hoi" data-nv-hoi="5-hoi"><p>Vì sao Make Group phần nhà trước khi vẽ ống khói?</p>
+    <button data-d="0">Để ống khói có vật liệu khác</button><button data-d="1">Để ống khói không dính vào mái, sửa cái này không méo cái kia</button><button data-d="0">Để file nhẹ hơn</button><p class="tb" role="status"></p></div>
+  <div class="that"><h3>Làm trong SketchUp</h3>
+    <p><a class="btn" href="assets/files/M5_NhaMau_8Buoc.skp" download>Tải file mẫu .skp (138 KB)</a></p>
+    <p class="note">Mở được từ SketchUp 2018. Trong file có 8 nhà xếp cạnh nhau, mỗi nhà là một bước.</p>
+    <label><input type="checkbox" data-nv="5-t1"> Dựng lại nhà mẫu trong file mới, đúng kích thước từng bước</label></div>
+</section>
+
+<!-- ================= BÀI 6 ================= -->
+<section class="bai" id="bai-6" data-ten="Góc nhìn, kiểu hiển thị, mặt cắt">
+  <h2>Góc nhìn, kiểu hiển thị, mặt cắt</h2>
+  <p class="dan">Cùng một mô hình, đổi camera là ra bản vẽ hoặc phối cảnh. Tự đặt khung nhìn cho đúng từng yêu cầu bên dưới.</p>
+  <div class="khung3d cao"><canvas id="cv6" aria-label="Nhà mẫu để đổi góc nhìn"></canvas>
+    <div class="dk cot-dk">
+      <div><small>Camera</small><div class="seg" id="s6cam"><button data-v="ortho">Parallel</button><button class="on" data-v="persp">Perspective</button><button data-v="2p">2-Point</button></div></div>
+      <div><small>Views</small><div class="seg" id="s6view"><button data-v="iso">Iso</button><button data-v="top">Top</button><button data-v="front">Front</button><button data-v="right">Right</button><button data-v="back">Back</button><button data-v="left">Left</button></div></div>
+      <div><small>Styles</small><div class="seg" id="s6kieu"><button data-v="xray">X-ray</button><button class="on" data-v="texture">Texture</button><button data-v="shaded">Shaded</button><button data-v="mono">Monochrome</button></div></div>
+      <div><small>Section Plane</small><div class="cat"><label><input type="checkbox" id="s6cat"> Bật</label><input type="range" id="s6vt" min="100" max="4900" step="50" value="1800" aria-label="Vị trí mặt cắt"><button class="btn small" id="s6dao">Đảo chiều</button></div></div>
+    </div></div>
+  <ol class="nv">
+    <li data-nv="6-md">Mặt đứng chính đúng tỉ lệ, không bị phối cảnh</li>
+    <li data-nv="6-2p">Phối cảnh mà mọi cạnh đứng đều thẳng đứng, kể cả khi nhìn từ trên xuống</li>
+    <li data-nv="6-xr">Nhìn xuyên qua tường</li>
+    <li data-nv="6-mo">Kiểm tra mặt trái, mặt phải <span>Mặt trái hiện màu xanh xám. Chuột phải, Reverse Faces để lật.</span></li>
+    <li data-nv="6-cat">Cắt ngang nhà và đảo chiều để xem nửa còn lại</li>
+  </ol>
+  <details><summary>Mẹo dùng mặt cắt</summary><ul><li>Tìm mặt cắt bị thất lạc bằng Outliner.</li><li>Chuột phải vào Section Plane, chọn Align View để nhìn vuông góc với mặt cắt. Kết hợp Parallel Projection là ra bản vẽ mặt cắt.</li><li>Lưu mỗi góc nhìn thành một Scene để quay lại và xuất ảnh.</li></ul></details>
+  <div class="that"><h3>Làm trong SketchUp</h3><label><input type="checkbox" data-nv="6-t1"> Lưu 4 Scene: mặt bằng, mặt đứng, mặt cắt, phối cảnh 2 điểm</label></div>
+  <p class="video">Vật liệu: <a href="https://www.youtube.com/watch?v=ZY1c-VsZcl8" target="_blank" rel="noopener">The Ultimate Guide to Materials and Textures</a> (TheSketchUpEssentials). Không thấy Texture, Position khi bấm chuột phải là do đang bấm vào group: bấm đúp vào trong group rồi bấm lại lên mặt.</p>
+</section>
+
+<!-- ================= BÀI 7 ================= -->
+<section class="bai" id="bai-7" data-ten="Solid Tools">
+  <h2>Solid Tools</h2>
+  <p class="dan">Cộng, trừ hai khối kín. Kết quả dưới đây do chính SketchUp tính. Chú ý thứ tự chọn: khối chọn trước là dao cắt.</p>
+  <div class="khung3d cao"><canvas id="cv7" aria-label="Kết quả Solid Tools"></canvas>
+    <div class="dk cot-dk"><div><small>Chọn khối trước</small><div class="seg" id="s7tt"><button data-v="th" class="on">Trụ, rồi Hộp</button><button data-v="ht">Hộp, rồi Trụ</button></div></div>
+    <div><small>Lệnh</small><div class="seg" id="s7op"><button class="on" data-v="none">Ban đầu</button><button data-v="union">Union</button><button data-v="subtract">Subtract</button><button data-v="trim">Trim</button><button data-v="intersect">Intersect</button></div></div>
+    <label class="cat"><input type="checkbox" id="s7tach"> Tách rời để xem</label></div></div>
+  <p class="tb" id="tb7" role="status"></p>
+  <ol class="nv"><li data-nv="7-sub">Khoét lỗ trụ vào hộp, không giữ lại trụ</li><li data-nv="7-trim">Khoét như trên nhưng giữ lại trụ</li><li data-nv="7-int">Lấy đúng phần hai khối giao nhau</li><li data-nv="7-hoi">Trả lời câu hỏi</li></ol>
+  <div class="hoi" data-nv-hoi="7-hoi"><p>Lệnh báo không phải solid. Kiểm tra gì trước?</p><button data-d="0">Vật liệu của khối</button><button data-d="1">Khối có hở mặt, thừa nét bên trong hay chưa group</button><button data-d="0">Khối có nằm trên trục toạ độ không</button><p class="tb" role="status"></p></div>
+  <details><summary>Sửa khối chưa kín</summary><ul><li>Chọn group, xem Entity Info: có dòng Volume là solid.</li><li>Chạy plugin Solid Inspector để tìm chỗ hở, nét thừa, mặt bên trong.</li><li>Tạo mặt còn thiếu bằng Face Finder trong JHS Powerbar.</li></ul></details>
+  <div class="that"><h3>Làm trong SketchUp</h3><label><input type="checkbox" data-nv="7-t1"> Khoét một ô cửa tròn trên tường bằng Subtract</label></div>
+  <p class="video">Xem thêm: <a href="https://www.youtube.com/watch?v=diEENeEZR4Q" target="_blank" rel="noopener">Solid Tools Introduction</a> (Trimble SketchUp) · <a href="https://www.youtube.com/watch?v=ljHYr1IS5bM" target="_blank" rel="noopener">The Ultimate Guide to Solid Modeling</a> (TheSketchUpEssentials)</p>
+</section>
+
+<!-- ================= BÀI 8 ================= -->
+<section class="bai" id="bai-8" data-ten="CAD sang SketchUp, plugin">
+  <h2>CAD sang SketchUp, plugin</h2>
+  <p class="dan">Bản CAD vừa import còn hở nét nên không tạo mặt được. Tìm và bấm vào các chỗ hở để nối, rồi tạo mặt và kéo khối.</p>
+  <div class="khung3d cao"><canvas id="cv8" aria-label="Mặt bằng CAD vừa import"></canvas>
+    <div class="dk"><button class="btn small" id="s8mat">Tạo mặt (Face Finder)</button><button class="btn small" id="s8khoi">Kéo khối (Joint Push Pull)</button><button class="btn small" id="s8lai">Làm lại</button></div></div>
+  <p class="tb" id="tb8" role="status">Có 4 chỗ hở. Lăn chuột để phóng to sau khi bấm vào khung.</p>
+  <ol class="nv"><li data-nv="8-ho">Nối đủ 4 chỗ hở</li><li data-nv="8-mat">Tạo mặt từ nét kín</li><li data-nv="8-khoi">Kéo khối, tô màu phân biệt từng loại</li><li data-nv="8-tt">Xếp đúng quy trình</li></ol>
+  <h3>Xếp lại quy trình</h3>
+  <ol class="xep" id="xep8"></ol>
+  <p><button class="btn" id="xep8soat">Kiểm tra thứ tự</button></p><p class="tb" id="xep8tb" role="status"></p>
+  <h3>Plugin nên có</h3>
+  <div class="cuon"><table class="bang"><thead><tr><th>Plugin</th><th>Dùng khi</th></tr></thead><tbody>
+    <tr><td>Edge Tools</td><td>Xử lý nét thừa, nét hở sau khi import CAD</td></tr><tr><td>JHS Powerbar</td><td>Face Finder: tạo mặt hàng loạt từ nét kín</td></tr><tr><td>Joint Push Pull</td><td>Tạo bề dày cho mặt cong, kéo nhiều mặt cùng lúc</td></tr><tr><td>FredoScale</td><td>Co giãn, vuốt, bẻ, xoắn khối</td></tr><tr><td>Curviloft</td><td>Tạo mặt cong nối giữa các đường</td></tr><tr><td>Selection Toys</td><td>Lọc chọn theo loại: chỉ mặt, chỉ nét, chỉ component</td></tr><tr><td>Solid Inspector</td><td>Tìm lỗi làm khối không kín</td></tr></tbody></table></div>
+  <div class="that"><h3>Làm trong SketchUp</h3><label><input type="checkbox" data-nv="8-t1"> Import một mặt bằng CAD của bạn, tạo mặt và kéo khối, mỗi màu một group</label></div>
+  <p class="video">Xem thêm: <a href="https://www.youtube.com/watch?v=7rrWgMea-vc" target="_blank" rel="noopener">Import and Cleanup CAD Files</a> (Trimble SketchUp) · <a href="https://www.youtube.com/watch?v=d8ucLEXaNDI" target="_blank" rel="noopener">Joint Push Pull</a> (TutorialsUp)</p>
+</section>
+
+<!-- ================= BÀI 9 ================= -->
+<section class="bai" id="bai-9" data-ten="Địa hình và lưới quad">
+  <h2>Địa hình và lưới quad</h2>
+  <p class="dan">Từ đường đồng mức phẳng đến địa hình nhẹ mà vẫn chi tiết trong ranh đất.</p>
+  <div class="khung3d cao"><canvas id="cv9" aria-label="Địa hình từ đường đồng mức"></canvas>
+    <div class="dk cot-dk">
+      <label class="keo">Nâng cao độ đồng mức <input type="range" id="t9cao" min="0" max="100" value="0"></label>
+      <label class="keo">Mật độ lưới <input type="range" id="t9luoi" min="8" max="56" step="4" value="16"></label>
+      <div class="seg" id="t9kieu"><button class="on" data-v="net">Chỉ đồng mức</button><button data-v="luoi">Tạo lưới</button><button data-v="gop">Gộp theo ranh</button></div></div></div>
+  <p class="tb" id="tb9" role="status">Đồng mức từ CAD đang nằm phẳng. Kéo thanh cao độ để nâng.</p>
+  <ol class="nv"><li data-nv="9-cao">Nâng đồng mức lên đủ cao độ</li><li data-nv="9-luoi">Tạo lưới địa hình đủ mịn, từ 32 ô mỗi cạnh</li><li data-nv="9-gop">Gộp: trong ranh mịn, bao cảnh thưa, tổng số mặt giảm</li><li data-nv="9-sub">Làm mượt khối quad bên dưới tới mức 2</li><li data-nv="9-tri">So với lưới tam giác</li></ol>
+  <details><summary>Lỗi TopoShaper hay gặp</summary><div class="hai"><figure><img src="assets/img/hoc-sketchup/topo-loi.webp" alt="Khung vàng không phủ hết đồng mức" loading="lazy"><figcaption>Lỗi: khung vàng không phủ hết đồng mức.</figcaption></figure><figure><img src="assets/img/hoc-sketchup/topo-dung.webp" alt="Khung vàng phủ đủ đồng mức" loading="lazy"><figcaption>Đúng: vẽ thêm vài đường mồi cho đầy khung.</figcaption></figure></div><p>Để khung thành một group riêng đặt kế bên, đừng để dính vào đường đồng mức. Máy yếu thì dùng địa hình Sandbox cho bao cảnh, TopoShaper cho phần trong ranh.</p></details>
+  <h3>Vì sao dựng khối cong bằng quad?</h3>
+  <p>Mặt bốn cạnh có chiều, có hướng: làm mượt đều, chọn theo vòng (Ring, Loop) được, ốp vật liệu dễ hơn. Thử vặn tháp rồi tăng mức SubD.</p>
+  <div class="khung3d cao"><canvas id="cv9b" aria-label="Khối quad làm mượt bằng SubD"></canvas>
+    <div class="dk cot-dk"><label class="keo">Vặn tháp <input type="range" id="q9van" min="0" max="180" value="40"></label><label class="keo">Thắt eo <input type="range" id="q9eo" min="30" max="130" value="60"></label>
+      <div><small>Mức SubD</small><div class="seg" id="q9muc"><button class="on" data-v="0">0</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button></div></div>
+      <div><small>Lưới gốc</small><div class="seg" id="q9luoi"><button class="on" data-v="quad">Quad</button><button data-v="tri">Tam giác</button></div></div></div></div>
+  <p class="tb" id="tb9b" role="status"></p>
+  <div class="that"><h3>Làm trong SketchUp</h3><label><input type="checkbox" data-nv="9-t1"> Tạo địa hình từ một file đồng mức bằng Sandbox, From Contours</label></div>
+  <p class="video">Xem thêm: <a href="https://www.youtube.com/watch?v=zt2-q3Zb7JE" target="_blank" rel="noopener">TopoShaper</a> (TutorialsUp) · <a href="https://www.youtube.com/watch?v=j90dtDsfnJg" target="_blank" rel="noopener">Sandbox Tools</a> (TutorialsUp) · <a href="https://www.youtube.com/watch?v=zi_wm_V9Hz0" target="_blank" rel="noopener">Quad Face Tools</a> (TheSketchUpEssentials) · <a href="https://www.youtube.com/watch?v=muu_Hh7Uyc8" target="_blank" rel="noopener">Subdivision Modeling</a> (TheSketchUpEssentials)</p>
+</section>
+
+      <div class="chuyen"><button class="btn" id="baiTruoc">Bài trước</button><button class="btn" id="baiSau">Bài tiếp theo</button></div>
+    </div>
+  </div>
+</main>
+<script src="data/cai-dat.js?v=69"></script>
+<script src="assets/js/site.js?v=69"></script>
+<script src="data/hoc-su-mau.js?v=69"></script>
+<script src="assets/js/su3d.js?v=69"></script>
+<script src="assets/js/su-mini.js?v=69"></script>
+<script src="assets/js/hoc-sketchup.js?v=69"></script>
+</body>
+</html>

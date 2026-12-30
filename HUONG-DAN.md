@@ -51,6 +51,8 @@ Sửa `data/bai-viet.js` — trong file có sẵn mẫu. Bài mới nhất tự 
 | `chi-tiet.html?id=...` | Chi tiết một plugin (dùng chung, đọc theo `id`) |
 | `thu-vien.html` | Thư viện |
 | `bai-viet.html` | Bài viết |
+| `workshop.html` | Danh sách workshop, có thẻ dẫn vào trang Học SketchUp |
+| `hoc-sketchup.html` | Học SketchUp: 9 bài tương tác. Sửa chữ, link video ngay trong file này |
 
 Màu sắc nằm ở đầu file `assets/css/style.css` (bảng màu M5).
 
@@ -69,3 +71,10 @@ Mật khẩu không được ghi vào file nào. Nhập đúng một lần, web 
 
 `data/home-ban.json` ghi bản mới nhất của HOME (`home`) và HOME Lite (`lite`) + link tải. Nút **Kiểm tra cập nhật**
 trong HOME đọc file này. Phát hành bản mới: đóng gói lại Laboratory (dong_goi.py) rồi nâng số `ban` ở đây.
+
+## Trang Học SketchUp
+
+- `hoc-sketchup.html`: chữ của 9 bài, nhiệm vụ, link video. Mỗi nhiệm vụ có mã `data-nv`, đừng đổi mã vì tiến độ người học lưu theo mã.
+- `assets/js/hoc-sketchup.js`: logic từng bài. `assets/js/su-mini.js`: bản SketchUp mini. `assets/js/su3d.js`: khung nhìn 3D.
+- `data/hoc-su-mau.js`: hình học xuất từ SketchUp 2023 (nhà 8 bước, Solid Tools). `assets/files/M5_NhaMau_8Buoc.skp`: file mẫu cho người học tải.
+- Nội dung lấy từ slide "Giáo trình SketchUp - M5"; phần bổ sung có ghi video nguồn ở cuối mỗi bài.
